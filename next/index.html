@@ -6128,6 +6128,10 @@ body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra :is(.tk-ag,.tk-er,.tk-crumb,.tk-epd
 body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .tk-er.open{background:var(--um-tint);border-color:var(--um-tl)}
 body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .tk-gq{height:44px;border-radius:22px;background:#0f1116;border-color:var(--um-line)}
 
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra[data-homecat="watch"].u-home :is(#trakt,#apps):not([hidden]){display:block}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra[data-homecat="all"] #home>:is(#trakt,#apps),body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra[data-homecat="watch"] :is(#hero,.homebar){display:none}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra[data-homecat="watch"] #trakt>.ap-head .cathead{font-size:1.18rem}body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra[data-homecat="watch"] #apps{margin-top:26px}
+:root:not(.pa-fsnav) body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .homefilter:has(button:nth-child(6)) button{font-size:.7rem;padding:0 1px}
 /* Games: quiet covers until you play */
 body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .gtile{padding:10px 10px 14px;border-radius:26px;border:1px solid var(--um-line2);background:var(--um-row)}
 body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .gtile .art{border-radius:18px;box-shadow:none}
@@ -7018,7 +7022,7 @@ A.goTab=goTab;A.homeSearching=()=>!!String(homeQ||'').trim();
 function renderHome(){setTimeout(()=>A.railSync&&A.railSync(),0);A.renderApps&&A.renderApps();if(A.newsDash)A.newsDash.paint();
   const tv=!!THEMES[prefs.look].tv,last=store.get('pa-last',null),lg=last&&A.games[last];
   const hero=$('hero');hero.classList.toggle('cv',tv);
-  const seen=store.get('pa-seen',[]);let filt=store.get('pa-homecat','all');if(CATS.some(c=>c[0]===filt)){homeSub=filt;filt='games';store.set('pa-homecat','games')}if(!tv&&filt==='watch')filt='all';const ffOn=store.get('pa-ff-on','off')==='on',audOn=store.get('pa-aud-on','on')==='on',drvOn=store.get('pa-drv-on','on')==='on';if(filt==='fantasy'&&!ffOn)filt='all';if(filt==='audio'&&!audOn)filt='all';if(filt==='drive'&&!drvOn)filt='all';const dash=A.getOpt('homeDash')!=='classic',newsTab=!!(A.newsDash&&A.newsDash.available())&&!dash;if(filt==='news'&&dash){filt='all';store.set('pa-homecat','all');if(A.hd&&A.hd.has('news'))A.hd.open('news')}if(filt==='news'&&!newsTab)filt='all';const few=!tv&&store.get('pa-cats','all')==='few';if(few&&CATS.some(c=>c[0]===filt))filt='all';document.body.dataset.homecat=filt;if(A.hd)A.hd.paint();
+  const seen=store.get('pa-seen',[]);let filt=store.get('pa-homecat','all');if(CATS.some(c=>c[0]===filt)){homeSub=filt;filt='games';store.set('pa-homecat','games')}if(!tv&&prefs.look!=='umbra'&&filt==='watch')filt='all';const ffOn=store.get('pa-ff-on','off')==='on',audOn=store.get('pa-aud-on','on')==='on',drvOn=store.get('pa-drv-on','on')==='on';if(filt==='fantasy'&&!ffOn)filt='all';if(filt==='audio'&&!audOn)filt='all';if(filt==='drive'&&!drvOn)filt='all';const dash=A.getOpt('homeDash')!=='classic',newsTab=!!(A.newsDash&&A.newsDash.available())&&!dash;if(filt==='news'&&dash){filt='all';store.set('pa-homecat','all');if(A.hd&&A.hd.has('news'))A.hd.open('news')}if(filt==='news'&&!newsTab)filt='all';const few=!tv&&store.get('pa-cats','all')==='few';if(few&&CATS.some(c=>c[0]===filt))filt='all';document.body.dataset.homecat=filt;if(A.hd)A.hd.paint();
   const isCat=filt==='games'&&!homeQ.trim();
   const picks=store.get('pa-banner','show')==='hide'?[]:filt==='all'?heroSlides(last,tv):isCat?catSlides(filt):[];
   if(lastTab!==filt){heroIdx=0;lastTab=filt}
@@ -7032,7 +7036,7 @@ function renderHome(){setTimeout(()=>A.railSync&&A.railSync(),0);A.renderApps&&A
   let fl=$('homefilter');if(!fl){fl=document.createElement('div');fl.id='homefilter';fl.className='homefilter';fl.setAttribute('role','toolbar');fl.setAttribute('aria-label','Filter games');$('games').before(fl);
     fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;A.sfx.tick();goTab(b.dataset.c)})}
   if(tv){if(fl.nextElementSibling!==hero)hero.before(fl)}else if(fl.nextElementSibling!==$('games'))$('games').before(fl);
-  fl.innerHTML=[['all',tv||dash?'Home':'All',A.order.length],...(few?[]:[['games','Games',A.order.length]]),...(favs.length?[['fav','Favorites',favs.length]]:[]),...(tv?[['watch','Watch','']]:[]),...(ffOn?[['fantasy','Fantasy',A.alerts&&A.alerts.countBy&&A.alerts.countBy('Fantasy')||'']]:[]),...(audOn?[['audio','Audio','']]:[]),...(drvOn?[['drive','Drive','']]:[]),...(newsTab?[['news','News','']]:[])].map(([c,l,n])=>`<button data-c="${c}" aria-pressed="${filt===c}" aria-label="${l}">${A.icon({all:'home',games:'sports_esports',puzzle:'extension',cards:'style',arcade:'sports_esports',words:'text_fields',fav:'star',watch:'live_tv',fantasy:'football',news:'rss',audio:'headphones',drive:'directions_car'}[c]||'apps')}<span>${l}</span>${n===''?'':`<b${c==='fantasy'?' class="al"':''}>${n}</b>`}</button>`).join('');
+  fl.innerHTML=[['all',tv||dash?'Home':'All',A.order.length],...(few?[]:[['games','Games',A.order.length]]),...(favs.length?[['fav','Favorites',favs.length]]:[]),...(tv||prefs.look==='umbra'?[['watch','Watch','']]:[]),...(ffOn?[['fantasy','Fantasy',A.alerts&&A.alerts.countBy&&A.alerts.countBy('Fantasy')||'']]:[]),...(audOn?[['audio','Audio','']]:[]),...(drvOn?[['drive','Drive','']]:[]),...(newsTab?[['news','News','']]:[])].map(([c,l,n])=>`<button data-c="${c}" aria-pressed="${filt===c}" aria-label="${l}">${A.icon({all:'home',games:'sports_esports',puzzle:'extension',cards:'style',arcade:'sports_esports',words:'text_fields',fav:'star',watch:'live_tv',fantasy:'football',news:'rss',audio:'headphones',drive:'directions_car'}[c]||'apps')}<span>${l}</span>${n===''?'':`<b${c==='fantasy'?' class="al"':''}>${n}</b>`}</button>`).join('');
   fl.hidden=few&&fl.children.length<2;
   {const on=fl.querySelector('[aria-pressed="true"]');if(on&&fl.scrollWidth>fl.clientWidth+2){fl.scrollLeft=Math.max(0,on.offsetLeft-(fl.clientWidth-on.offsetWidth)/2)}
    const edge=()=>{fl.classList.toggle('more-l',fl.scrollLeft>6);fl.classList.toggle('more-r',fl.scrollLeft+fl.clientWidth<fl.scrollWidth-6)};edge();if(!fl.dataset.edge){fl.dataset.edge=1;fl.addEventListener('scroll',edge,{passive:true})}}
@@ -8800,7 +8804,7 @@ function pairUp(){const c=cfg(),list=ordered(c).filter(s=>!c.hide.includes(s.id)
   let cols=2;try{cols=Math.max(2,getComputedStyle(ST._box).gridTemplateColumns.split(' ').length)}catch(e){}
   if(half.length&&span%cols===cols-1)ST[half[half.length-1].id].el.setAttribute('data-w','2')}
 try{const mq=matchMedia('(min-width:820px)');const rp=()=>{if(ST._box&&showing())pairUp()};if(mq.addEventListener)mq.addEventListener('change',rp);else if(mq.addListener)mq.addListener(rp)}catch(e){}
-function sync(){const box=ST._box;if(!box)return;const c=cfg(),list=ordered(c).filter(s=>!c.hide.includes(s.id)&&ok(s)),sg=sig(list,c);
+function sync(){const box=ST._box;if(!box)return;if(A.prefs.look==='umbra'){let p=$('hero');['trakt','apps'].forEach(k=>{const n=$(k);if(n&&p&&box.contains(n))p.after(n);if(n)p=n})}const c=cfg(),list=ordered(c).filter(s=>!c.hide.includes(s.id)&&ok(s)),sg=sig(list,c);
   if(box.dataset.sig!==sg){
     /* keep each card's element if it is still wanted, so open bodies don't flicker */
     const keep={};list.forEach(s=>{if(ST[s.id]&&ST[s.id].el&&ST[s.id].el.isConnected)keep[s.id]=ST[s.id].el});
@@ -8862,7 +8866,7 @@ A.hd.add({id:'news',name:'News',icon:'rss',hue:212,wide:true,
   paint(){A.newsDash.paint()},
   onOpen(){if(A.news&&A.news.reload&&A.newsData&&!(A.newsData().all||[]).length)A.news.reload()}});
 A.hd.add({id:'watch',name:'Watch',icon:'live_tv',hue:286,wide:true,
-  avail:()=>!tv()&&(!!($('trakt')&&!$('trakt').hidden)||!!($('apps')&&!$('apps').hidden)),
+  avail:()=>!tv()&&A.prefs.look!=='umbra'&&(!!($('trakt')&&!$('trakt').hidden)||!!($('apps')&&!$('apps').hidden)),
   watch(){return[$('trakt'),$('apps')]},
   peek(){const al=A.traktAlerts?A.traktAlerts():null;
     if(al&&al.length)return{t:clip(al[0].t,70),s:al.length>1?al[0].s+' · +'+(al.length-1)+' more':al[0].s,pk:''};
@@ -23123,7 +23127,7 @@ document.addEventListener('click',e=>{const t=e.target&&e.target.closest?e.targe
   else if(k==='book'){A.goTab('audio')}
   else if(k==='play'){const n=now();if(n){const b=document.createElement('button');b.dataset.alr=going(n)?'pause':'play';b.style.display='none';document.body.appendChild(b);b.click();b.remove();setTimeout(home,600)}}
   else if(k==='game'){A.open(x.dataset.id)}
-  else if(k==='watch'){const s=(A.traktSlides&&A.traktSlides()||[])[0];if(s&&s.it&&A.traktQuick)A.traktQuick(s.it);else if(A.hd&&A.hd.open)A.hd.open('watch',true)}
+  else if(k==='watch'){const s=(A.traktSlides&&A.traktSlides()||[])[0];if(s&&s.it&&A.traktQuick)A.traktQuick(s.it);else A.goTab('watch')}
 });
 
 /* over the full map, the book's little player opens the chapters instead of growing */
