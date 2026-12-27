@@ -6347,6 +6347,42 @@ body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.u-run .al-rb:has([data-alr=pause]) 
 .ux-ls button b{flex:1;min-width:0;font-weight:500;font-size:1.08rem;line-height:1.25;overflow-wrap:anywhere}.ux-ls button small{color:var(--um-m);font-size:.88rem;white-space:nowrap}
 .ux-ls button[aria-current]{background:var(--um-tint);border-color:var(--um-a)}.ux-ls button[aria-current] :is(b,small){color:var(--um-a)}
 .ux-ls p{margin:8px 10px;color:var(--um-m2);line-height:1.45}
+
+/* one card beside the map: the player and apps fill it; trip, speed, weather and what is ahead open in its place when asked for */
+.dv-glance,.dv-peekx{display:none}
+@media (orientation:landscape){
+.drv.nl .dv-dock>.dv-tile.dv-t1{flex:1 1 0!important;height:auto!important;min-height:0!important}
+.drv.nl .dv-dock>.dv-tile.dv-t2{display:none!important}
+.drv.nl.t2on .dv-dock>.dv-tile.dv-t1{display:none!important}
+.drv.nl.t2on .dv-dock>.dv-tile.dv-t2{display:block!important;flex:1 1 0!important;height:auto!important;min-height:0!important}
+.drv.nl.t2on .dv-peekx{display:flex;flex:none;align-items:center;justify-content:center;gap:8px;height:46px;border:0;border-radius:23px;font:600 15px var(--font,system-ui);color:#f4f4f5;background:rgba(24,26,33,.94);box-shadow:0 0 0 1px rgba(255,255,255,.14),0 14px 28px -14px #000;cursor:pointer}
+.drv.nl .dv-glance{display:flex;position:absolute;z-index:6;right:calc(var(--nlw) + 24px);bottom:12px;flex-direction:column;align-items:flex-end;gap:8px;pointer-events:none;max-width:min(240px,30vw)}
+.drv.nl[data-cs="left"] .dv-glance{right:12px}
+.drv.nl.mfs .dv-glance{right:12px;bottom:66px}
+.drv.nl.mfs .dv-gbt-wx{display:none}   /* the clock pill there already says the temperature */
+.drv.nl[data-m="preview"] .dv-glance{display:none}
+.drv.nl .dv-gbt{pointer-events:auto;display:flex;align-items:center;gap:8px;min-height:44px;max-width:100%;padding:6px 14px 6px 10px;border:0;border-radius:22px;text-align:left;color:#f4f4f5;font:600 17px var(--font,system-ui);background:rgba(18,20,26,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 14px 28px -16px #000;cursor:pointer}
+.drv.nl .dv-gbt svg,.drv.nl .dv-gbt img{width:26px;height:26px;flex:none}
+.drv.nl .dv-gbt-ah span{display:flex;flex-direction:column;min-width:0;font-size:14px;line-height:1.2}
+.drv.nl .dv-gbt-ah small{font-weight:400;font-size:12px;color:#b4b5be}
+.drv.nl .dv-gbt-ah em{font-style:normal;font-size:12px;color:#b4b5be}
+.drv.nl .dv-nbar .dv-nbt[data-dv]{cursor:pointer}
+.drv.nl.t2on .dv-t2 .dv-xg{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl.t2on .dv-dock>.dv-tile.dv-t2:not(#_){flex:1 1 0!important;height:auto!important}
+body .ux-hd small:not(#_),#ux-ch .ux-hd small{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+body .drv.nl.t2on .dv-t2 :is(.dv-tag,.dv-xt b,.dv-xt small){white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+body .drv.nl.t2on .dv-t2 .dv-h{flex-wrap:wrap;row-gap:4px}
+.drv.nl .dv-dock .dv-t1 .dv-xb{display:none!important}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-face.dv-np.pl{display:flex!important;flex-direction:column!important;justify-content:flex-end!important;gap:10px!important;padding:14px!important}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl>.dv-npr{flex:1 1 0!important;min-height:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:10px!important;margin:0!important;text-align:center}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-art.xl{flex:1 1 0!important;min-height:44px!important;max-height:180px!important;width:auto!important;height:auto!important;aspect-ratio:1;max-width:100%;border-radius:18px!important}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-art.xl>*{width:100%;height:100%;object-fit:cover}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-art.xl>svg{width:60%;height:60%}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-npt{flex:none!important;width:100%;min-width:0;text-align:center}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-npt b,body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl .dv-npt small{display:block;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.2}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl>.dv-ctl{flex:none!important;margin:0!important}
+body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.pl>.ux-chb{flex:none!important;margin:0!important}
+}
 </style><style id="dyn"></style>
 <style id="tiles"></style>
 
@@ -9117,6 +9153,7 @@ setInterval(tick,10000);document.addEventListener('visibilitychange',()=>{if(doc
 const _home=A.home;A.home=function(){_home.apply(this,arguments);tick()};
 const _open=A.open;if(_open)A.open=function(){const r=_open.apply(this,arguments);const el=document.getElementById('info');if(el&&A.active!=='home')el.hidden=true;return r};
 A.infoPaint=paint;A.infoOn=()=>P.show;
+A.wxLoad=()=>loadWx(false);
 A.wxNow=()=>{if(!W||!wx)return null;const c=code(wx.c,wx.day),d0=(wx.d||[])[0]||{},x=wx.x||{},r=v=>v==null||!isFinite(v)?null:Math.round(v);return{t:Math.round(wx.t),u:W.unit==='C'?'C':'F',lab:c[1],pic:pic(c[0]),lat:W.lat,lon:W.lon,place:String(W.name||'').split(',')[0],f:r(wx.f),hum:r(x.hum),wind:r(x.wind),wu:x.wu||'',hi:r(d0.hi),lo:r(d0.lo),pp:d0.p==null?null:d0.p,set:d0.set||'',h:(wx.h||[]).slice(0,6).map(q=>({t:q.t,v:Math.round(q.v),p:q.p==null?0:q.p,pic:pic(code(q.c,q.day)[0])}))}};
 A.wxIcon=(c,day)=>{const k=code(c,day);return{pic:pic(k[0]),lab:k[1]}};
 A.infoPanel=()=>`<div class="section-label">Home info bar</div>
@@ -11802,10 +11839,12 @@ function glTrees(now){const m=GL.map;if(!m||now-(GL.trt||0)<1600)return;const c=
 function glRouteCols(){const k=DVC.rgb+'|'+MV.dark+'|'+DVC.main;if(k===GL.ck)return;GL.ck=k;const m=GL.map,d=MV.dark,set=(id,c)=>{try{m.setPaintProperty(id,'line-color',c)}catch(_){}};
   set('r0',d?`rgba(${DVC.rgb},.13)`:`rgba(${DVC.rgbD},.10)`);set('r1',d?`rgba(${DVC.rgbL},.30)`:`rgba(${DVC.rgbD},.24)`);set('r2',d?DVC.cas:DVC.casD);set('r3',d?DVC.dark:DVC.main);set('r4','rgba(255,255,255,.28)');
   glCarCols()}
-function glRoute(now){const m=GL.map;if(!m||!m.getSource)return;const R=MV.route;let f0=0;
-  if(R&&R.ll){f0=R.from||0;if(S.mode==='nav'&&R.cum&&R.f){const c0=R.cum[Math.min(f0,R.cum.length-1)];while(f0>0&&(c0-R.cum[f0-1])*R.f<260)f0--}}
-  if(R!==GL.rr||(R&&Math.abs(f0-GL.rf)>=1&&now-GL.rt>700)){GL.rr=R;GL.rf=f0;GL.rt=now;
-    const src=m.getSource('route');if(src)src.setData(R&&R.ll&&R.ll.length>1?{type:'Feature',geometry:{type:'LineString',coordinates:R.ll.slice(f0).map(q=>[q[1],q[0]])}}:GLE)}
+/* nothing is drawn behind the car: while you are being guided, the route starts at the car and only runs ahead */
+function routeCut(R){if(S.mode!=='nav'||R!==S.R||!R.cum||R.cum.length<2)return null;const f=R.f||1,s=MV.rs!=null?MV.rs:G.sn&&G.sn.R===R?G.sn.s:(R.prog||0)/f,a=routeAt(R,s+10/f);return{la:a.la,lo:a.lo,i:a.i,s:s}}
+function glRoute(now){const m=GL.map;if(!m||!m.getSource)return;const R=MV.route,cut=R&&R.ll?routeCut(R):null,key=cut?Math.round(cut.s*(R.f||1)/2)*2+(MV.follow?1:0):-1;
+  if(R!==GL.rr||(key!==GL.rf&&now-GL.rt>150)){GL.rr=R;GL.rf=key;GL.rt=now;let L=R&&R.ll;
+    if(cut){let j=cut.i+1;if(MV.follow){const far=cut.s+60000/(R.f||1);while(j<L.length&&R.cum[j]<far)j++}else j=L.length;L=[[cut.la,cut.lo]].concat(L.slice(cut.i+1,j+1))}
+    const src=m.getSource('route');if(src)src.setData(L&&L.length>1?{type:'Feature',geometry:{type:'LineString',coordinates:L.map(q=>[q[1],q[0]])}}:GLE)}
   const A_=MV.alts||[];if(A_!==GL.ra||S.ri!==GL.ras){GL.ra=A_;GL.ras=S.ri;const src=m.getSource('alts');
     if(src)src.setData(A_.length?{type:'FeatureCollection',features:A_.map((r,i)=>i===S.ri||!r.ll?null:{type:'Feature',geometry:{type:'LineString',coordinates:r.ll.map(q=>[q[1],q[0]])}}).filter(Boolean)}:GLE)}}
 function glBld(){const m=GL.map,k=bhMul()+':'+prefs().b3;if(k===GL.bk)return;GL.bk=k;try{m.setPaintProperty('bld','fill-extrusion-height',glBldExpr());m.setPaintProperty('bld','fill-extrusion-base',['*',bhMul(),['coalesce',['get','render_min_height'],0]]);m.setLayoutProperty('bld','visibility',prefs().b3===false||S.lite?'none':'visible')}catch(_){}}
@@ -11871,7 +11910,7 @@ function draw(){const c=MV.c,W=MV.W,H=MV.H;if(!c||!W)return;MV.ms=0;if(GL.on&&GL
   /* the route: soft glow, dark edge, bright purple line */
   const lw=w=>w/s;c.lineJoin='round';c.lineCap='round';
   MV.alts.forEach((R,i)=>{if(i===S.ri)return;strokePath(c,R,k,s,0);c.strokeStyle=MV.dark?'rgba(30,32,44,.95)':'rgba(255,255,255,.9)';c.lineWidth=lw(11);c.stroke();c.strokeStyle=MV.dark?'rgba(150,150,175,.8)':'rgba(120,120,140,.85)';c.lineWidth=lw(7);c.stroke()});
-  const R=MV.route;if(R){const gl=MV.dark&&ptOn();let f0=R.from||0;if(S.mode==='nav'&&R.cum&&R.f){const c0=R.cum[Math.min(f0,R.cum.length-1)];while(f0>0&&(c0-R.cum[f0-1])*R.f<260)f0--}strokePath(c,R,k,s,f0);
+  const R=MV.route;if(R){const gl=MV.dark&&ptOn(),cut=routeCut(R);strokePath(c,R,k,s,cut?cut.i+1:0,cut?proj(cut.la,cut.lo):null);
     if(gl){const rb=ribCols();c.strokeStyle=`rgba(${rb.g},.10)`;c.lineWidth=lw(96);c.stroke();c.strokeStyle=`rgba(${rb.g},.2)`;c.lineWidth=lw(62);c.stroke();
       c.strokeStyle=rb.edge;c.lineWidth=lw(38);c.stroke();c.strokeStyle=rb.band;c.lineWidth=lw(33);c.stroke();c.strokeStyle=rb.rib;c.lineWidth=lw(16);c.stroke();c.strokeStyle=rb.core;c.lineWidth=lw(6);c.stroke();
       if(S.mode==='nav'&&!S.arr&&!S.lite&&!document.hidden&&!document.body.classList.contains('reduce-motion')){MV.flowOn=true;const per=lw(190),t=(performance.now()/1000*84)/s;c.setLineDash([lw(46),per-lw(46)]);c.lineDashOffset=-(t%per);c.strokeStyle='rgba(255,255,255,.34)';c.lineWidth=lw(3.4);c.stroke();c.setLineDash([])}}
@@ -11889,7 +11928,7 @@ function draw(){const c=MV.c,W=MV.W,H=MV.H;if(!c||!W)return;MV.ms=0;if(GL.on&&GL
     c.fillStyle=DVC.main;c.beginPath();c.arc(0,0,12.6,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.moveTo(0,-8);c.lineTo(6.5,6);c.lineTo(0,3);c.lineTo(-6.5,6);c.closePath();c.fill();c.restore()}}
 /* the route ribbon: a soft glow, a darker edge, the band, a light ribbon and a pale core, all made from the accent colour */
 function ribCols(){if(ribCols.k!==DVC.rgb){const b=DVC.rgb.split(',').map(Number),W=[255,255,255],K=[0,0,0],h=a=>accHex(a);ribCols.k=DVC.rgb;ribCols.v={g:accMix(b,W,.2).join(),edge:h(accMix(b,K,.4)),band:h(accMix(b,W,.22)),rib:h(accMix(b,W,.55)),core:h(accMix(b,W,.9))}}return ribCols.v}
-function strokePath(c,R,k,s,from){c.beginPath();const P=R.pts,minD=1.6/s;let lx=-1e9,ly=-1e9,st=true;
+function strokePath(c,R,k,s,from,first){c.beginPath();const P=R.pts,minD=1.6/s;let lx=-1e9,ly=-1e9,st=true;if(first){lx=first.x*k;ly=first.y*k;c.moveTo(lx,ly);st=false}
   for(let i=from;i<P.length;i++){const x=P[i][0]*k,y=P[i][1]*k;if(st){c.moveTo(x,y);st=false;lx=x;ly=y;continue}if(Math.abs(x-lx)+Math.abs(y-ly)<minD&&i<P.length-1)continue;c.lineTo(x,y);lx=x;ly=y}}
 function pin(c,x,y,on,dest,stop,park){c.save();c.translate(x,y);c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=6;const r=park?15:on||dest?14:11;c.fillStyle=park?'#3b82f6':dest?(A.prefs.look==='umbra'?'#ffd27d':'#ff5c8a'):stop?'#ffb347':on?DVC.pinOn:DVC.pin;
   c.beginPath();c.arc(0,-r-6,r,Math.PI*.8,Math.PI*.2,false);c.lineTo(0,0);c.closePath();c.fill();c.shadowBlur=0;c.fillStyle='#fff';if(park){c.font='800 '+Math.round(r*1.15)+'px Roboto,system-ui,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('P',0,-r-5.5)}else{c.beginPath();c.arc(0,-r-6,r*.38,0,7);c.fill()}c.restore()}
@@ -12244,8 +12283,13 @@ function skeleton(){S.mfs=false;XP.on=null;clearTimeout(XP.tm);const P=places(),
     <button type="button" class="dv-ts" data-dv="ts" aria-live="polite" aria-label="d/TS link status" hidden></button>
     <div class="dv-bot"><div class="dv-road" hidden></div><div class="dv-sp dv-mspd" hidden role="img"></div><div class="dv-lim dv-mlim us" hidden role="img"></div><div class="dv-nbar" hidden></div><button class="dv-svb" data-dv="sv" hidden>${A.icon('streetview')}<span>Look around</span></button><div class="dv-eta" hidden></div><div class="dv-clk" role="timer" aria-label="Time and battery"></div></div>
     <div class="dv-mp" role="group" aria-label="Music" hidden></div>
-    <div class="dv-ps" hidden></div><div class="dv-msg" hidden></div><span class="dv-att"></span></section>
-  <aside class="dv-dock">${tileHtml(T1)}${tileHtml(T2)}</aside></div></div>`}
+    <div class="dv-ps" hidden></div><div class="dv-msg" hidden></div><div class="dv-glance"><button type="button" class="dv-gbt dv-gbt-ah" data-dv="peek" data-f="ahd" hidden></button><button type="button" class="dv-gbt dv-gbt-wx" data-dv="peek" data-f="wx" aria-label="Weather" hidden></button></div><span class="dv-att"></span></section>
+  <aside class="dv-dock">${tileHtml(T1)}${tileHtml(T2)}<button type="button" class="dv-peekx" data-dv="peek" data-f="">${A.icon('close')}<span>Back</span></button></aside></div></div>`}
+/* the second card (trip, speed, weather, nearby, ahead) only shows when you ask: tap the arrival time, the weather or a warning on the map. It goes back by itself */
+function peek(f){const d=Q('.drv'),t=tl(T2);if(!d||!t||!d.classList.contains('nl'))return;clearTimeout(S.pkT);const on=!!f;if(on&&S.mfs){const m=Q('[data-dv="mfs"]');if(m)m.click()}
+  if(on&&XP.on)tileXp(XP.on,false,true);d.classList.toggle('t2on',on);t.classList.toggle('xp',on);
+  if(on){T2.user=true;layoutTile(T2);turn(T2,Math.max(0,T2.faces.findIndex(x=>x[0]===f)));S.pkT=setTimeout(()=>peek(''),30000);const a=Q('.dv-dock');if(a&&!a._pk){a._pk=1;a.addEventListener('pointerdown',()=>{if(d.classList.contains('t2on')){clearTimeout(S.pkT);S.pkT=setTimeout(()=>peek(''),30000)}},{passive:true})}}
+  else{T2.user=false;layoutTile(T1);turn(T2,T2.def())}setTimeout(xmRefresh,0)}
 /* repaint a spot only when its words changed, so a button is never swapped out from under a tap */
 function put(el,h){if(el&&el._h!==h){el._h=h;el.innerHTML=h}}
 const speedSkel=()=>`<div class="dv-h">Speed<button class="dv-tag dv-gs" data-dv="lochelp" data-k="off" aria-label="GPS status. Tap for location help"></button></div><div class="dv-sprow"></div><div class="dv-strip" hidden><span class="dv-sti"></span><button class="dv-bt2 end sm" data-dv="end" aria-label="End directions">${A.icon('close')}<span>End</span></button></div><div class="dv-xm"></div>`;
@@ -12261,7 +12305,7 @@ function paintSpeed(){const f=Q('.dv-speed');if(!f)return;const u=mi(),sp=G.sp==
     <div class="dv-spi">${hdg?`<b>${hdg}</b>`:''}${rd?`<small class="dv-rd" aria-label="Road: ${esc(rd)}">${esc(rd)}</small>`:''}<small>${esc(info)}</small></div>`);
   const g=f.querySelector('.dv-gs');if(g){if(g.textContent!==gi.t)g.textContent=gi.t;if(g.dataset.k!==gi.k)g.dataset.k=gi.k}
   {const nb=Q('.dv-nbar');if(nb){const on=S.mode==='nav'&&!!R;nb.hidden=!on;if(on){if(S.arr)put(nb,`<span class="dv-nbt"><b>You’ve arrived</b><small>${esc(S.dest?S.dest.n:'')}</small></span><button type="button" class="dv-bt2 go sm" data-dv="end" aria-label="Done">${A.icon('check')}<span>Done</span></button>`);
-    else{const rem=R.rem!=null?R.rem:R.dist,remT=R.remT!=null?R.remT:R.dur;put(nb,`<span class="dv-nbt"><b>${esc(fclock(Date.now()+remT*1000))}</b><small>${esc(fdur(remT))} · ${esc(fdist(rem))}</small></span><button type="button" class="dv-bt2 end sm" data-dv="end" aria-label="End directions">${A.icon('close')}<span>End</span></button>`)}}}}
+    else{const rem=R.rem!=null?R.rem:R.dist,remT=R.remT!=null?R.remT:R.dur;put(nb,`<span class="dv-nbt" data-dv="peek" data-f="trip" role="button" tabindex="0" title="Trip details"><b>${esc(fclock(Date.now()+remT*1000))}</b><small>${esc(fdur(remT))} · ${esc(fdist(rem))}</small></span><button type="button" class="dv-bt2 end sm" data-dv="end" aria-label="End directions">${A.icon('close')}<span>End</span></button>`)}}}}
   try{progLine(f,nav,R)}catch(_){}
   const st=f.querySelector('.dv-strip');if(st){st.hidden=!nav;if(nav){const rem=R.rem!=null?R.rem:R.dist,remT=R.remT!=null?R.remT:R.dur;put(st.querySelector('.dv-sti'),`<b>${esc(fclock(Date.now()+remT*1000))}</b><span>${esc(fdur(remT))}</span><span>${esc(fdist(rem))}</span>`)}}
   putX(f.querySelector('.dv-xm'),spXm(u,lv,hdg,gi))}
@@ -12457,6 +12501,7 @@ function ahRows(){const L=ahList(),ok=[];if(RW.st==='ok')ok.push('weather');if(A
   const body=L.length?`<div class="dv-xrs">${L.slice(0,8).map(row).join('')}</div>`:ok.length?`<div class="dv-rwn tt-ok">Nothing to watch for ahead.</div>`:`<small class="dv-xe">${AH.nBusy||AH.pBusy||RW.st==='load'?'Checking the road ahead…':'Couldn’t check the road ahead right now.'}</small>`;
   return`<div class="dv-rwh">Ahead on your route</div>`+body+(ok.length?`<small class="dv-xe">Checked: ${ok.join(', ')}${ttOn()?'':'. Add a TomTom key in Drive settings to include crashes and road closures'}.</small>`:'')}
 function ahdFill(){const f=Q('.dv-ahd');if(!f)return;const R=S.mode==='nav'&&!S.arr?S.R:null,L=R?ahList():[];let h;
+  {const g=Q('.dv-gbt-ah');if(g){const x=L[0];g.hidden=!x;if(x)put(g,(x.pic||A.icon(x.ic))+'<span><b>'+esc(x.t)+'</b><small>'+esc(x.s)+'</small></span>'+(L.length>1?'<em>+'+(L.length-1)+'</em>':''))}}
   if(!R)h=`<div class="dv-h">Ahead</div><div class="dv-ahe"><b>${S.arr?'You’ve arrived':'Nothing ahead yet'}</b><small>${S.arr?esc(S.dest?S.dest.n:''):'Start directions and weather, crashes and places along the road show here.'}</small></div>`;
   else if(!L.length){const chk=AH.nBusy||AH.pBusy||RW.st==='load';h=`<div class="dv-h">Ahead</div><div class="dv-ahe ok"><b>${chk?'Checking the road…':'Clear road ahead'}</b><small>${chk?'Looking at weather and traffic on your route.':'Nothing to watch for on your route.'}</small></div>`}
   else{const row=x=>`<div class="dv-ahr lv-${x.lv}"><span class="dv-ai">${x.pic||A.icon(x.ic)}</span><span class="dv-at"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></div>`;
@@ -12528,7 +12573,7 @@ function tripFill(){const f=Q('.dv-trip');if(!f)return;const R=S.mode==='preview
   if(btn&&on){btn.className='dv-bt2 '+(S.arr?'go':'end');const sp=btn.querySelector('span'),w=S.arr?'Done':'End';if(sp&&sp.textContent!==w)sp.textContent=w;btn.setAttribute('aria-label',S.arr?'Done':'End directions')}
   {const n=S.mode==='nav'&&!S.arr?ahList().filter(x=>x.lv>=2).length:0;dotMark(T2,'trip',n);if(AH.mk!=null&&n>AH.mk)pingFace(T2,'trip');AH.mk=n}
   putX(f.querySelector('.dv-xm'),tripXm());try{ahdFill()}catch(_){}}
-function wxFill(){const f=Q('.dv-wx');if(!f)return;const w=A.wxNow&&A.wxNow();{const wk=w?w.t+'|'+w.lab+'|'+w.place:'';if(f._k!=null&&f._k!==wk)pingFace(T2,'wx');f._k=wk}
+function wxFill(){const f=Q('.dv-wx');if(!f)return;const w=A.wxNow&&A.wxNow();{const g=Q('.dv-gbt-wx');if(g){g.hidden=!w;if(w)put(g,w.pic+'<b>'+esc(w.t)+'°</b>')}}if(A.wxLoad&&Date.now()-(S.wxT||0)>3e5){S.wxT=Date.now();A.wxLoad().then(()=>wxFill(),()=>{})}{const wk=w?w.t+'|'+w.lab+'|'+w.place:'';if(f._k!=null&&f._k!==wk)pingFace(T2,'wx');f._k=wk}
   const sx=f.querySelector('.dv-xm'),st=sx?sx.scrollTop:0;
   put(f,w?`<div class="dv-h">Weather${w.place?`<em class="dv-tag">${esc(w.place)}</em>`:''}</div><div class="dv-wxr">${w.pic}<span class="dv-wxt"><b>${esc(w.t)}°${esc(w.u)}</b><small>${esc(w.lab)}</small></span></div>${(S.mode==='nav'||S.mode==='preview')?rwTiny():''}<div class="dv-xm">${wxXm(w)}</div>`:`<div class="dv-h">Weather</div><p class="dv-empty">Set your weather place on the Home screen and it shows here.</p>`);
   if(st){const n=f.querySelector('.dv-xm');if(n)n.scrollTop=st}fadeSoon()}
@@ -12840,7 +12885,8 @@ function moving(X,ms){const e=tlq(X,'.dv-3d');if(!e)return;e.classList.add('mv')
 function spin(X,deg,anim){const t=tl(X);if(!t)return;if(S.lite){t.querySelectorAll('.dv-face').forEach(f=>{f.style.transition='none';f.style.transform='none'});return}const rm=document.body.classList.contains('reduce-motion'),tr=anim&&!rm?'transform .8s cubic-bezier(.22,.9,.28,1)':'none',r=X.r.toFixed(1),th=360/X.faces.length;
   /* each face carries its own turn (not one rotated drum around them): a nested +120/-120 degree turn left a dead vertical strip where taps hit the drum instead of the face */
   t.querySelectorAll('.dv-face').forEach((f,i)=>{f.style.transition=tr;f.style.transform='translateZ(-'+r+'px) rotateY('+(i*th+deg).toFixed(2)+'deg) translateZ('+r+'px)'})}
-function layoutTile(X){const t=tl(X);if(!t)return;const w=t.clientWidth,h=t.clientHeight;if(w<10)return;X.w=w;X.r=w/(2*Math.tan(Math.PI/X.faces.length));
+function layoutTile(X){const t=tl(X);if(!t)return;if(X===T1){if(t.closest('.drv.nl')&&innerWidth>innerHeight){t.classList.add('xp');t.dataset.one='1'}else if(t.dataset.one){t.classList.remove('xp');delete t.dataset.one}}   /* one card, full height: the roomy layout */
+  const w=t.clientWidth,h=t.clientHeight;if(w<10)return;X.w=w;X.r=w/(2*Math.tan(Math.PI/X.faces.length));
   t.dataset.sz=h<340?'short':'tall';t.dataset.h=h<135?'xs':h<175?'s':'m';t.dataset.w=w<300?'narrow':w>520?'wide':'mid';t.style.setProperty('--aw',Math.round(Math.max(96,Math.min(210,w*.6,h*.36)))+'px');
   spin(X,-X.fa*360/X.faces.length,false)}
 function syncFaces(X){const t=tl(X);if(!t)return;t.dataset.on=X.faces[X.fi]?X.faces[X.fi][0]:'';t.querySelectorAll('.dv-face').forEach((f,i)=>{const on=i===X.fi;f.classList.toggle('on',on);f.setAttribute('aria-hidden',on?'false':'true');f.querySelectorAll('button,a,input,[role=slider]').forEach(el=>{el.tabIndex=on?0:-1})});
@@ -13453,6 +13499,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   else if(k==='night'){if(isNight()){if(hudBtn()){hudOpen(true);return}setPref({night:'off'});dayNight();nightBtn();return}setPref({night:'on'});dayNight();nightBtn()}
   else if(k==='hud')hudOpen();else if(k==='cast')castDlg();else if(k==='set')setDlg();else if(k==='places')placesDlg();
   else if(k==='apv')apGo(b.dataset.v||'');else if(k==='aps'){AP.s[b.dataset.v]=b.dataset.s;AP.n=0;if(b.dataset.v==='aud'&&A.aud&&A.aud.books)A.aud.books(true);appsFill()}
+  else if(k==='peek')peek(b.dataset.f);
   else if(k==='face'){const X=b.dataset.t==='t2'?T2:T1;X.user=true;faceTo(X,+b.dataset.i)}
   else if(k==='dm')driveMode(!modeOn());else if(k==='lochelp')locHelp();else if(k==='nbk')nbCat(b.dataset.k);else if(k==='nbp')nbPick(+b.dataset.i);else if(k==='nbg')nbMaps(+b.dataset.i);else if(k==='nbr')nbLoad(true);else if(k==='sv')svGo();
   else if(k==='layer'){const o=['google','sat','street','carto','osm'],c=o.indexOf(prefs().map),nx=o[(c<0?0:c+1)%o.length];setPref({map:nx});setSrc();b.setAttribute('aria-label','Map type: '+MAPS[nx][0]);A.snack(nx==='street'?'Map: Street View. Tap the map to pick a spot, then press Look around.':'Map: '+MAPS[nx][0])}
