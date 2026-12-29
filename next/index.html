@@ -6348,6 +6348,53 @@ body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.u-run .al-rb:has([data-alr=pause]) 
 .ux-ls button[aria-current]{background:var(--um-tint);border-color:var(--um-a)}.ux-ls button[aria-current] :is(b,small){color:var(--um-a)}
 .ux-ls p{margin:8px 10px;color:var(--um-m2);line-height:1.45}
 
+/* ---------- the card beside the map: small, mid and large ---------- */
+.u-size,.u-more,.u-way{display:none}
+@media (orientation:landscape){
+.drv.nl .dv-t1>.u-size{display:grid;place-items:center;position:absolute;z-index:9;top:7px;right:7px;width:38px;height:34px;padding:0;border:0;border-radius:17px;background:rgba(0,0,0,.38);color:inherit;opacity:.85;cursor:pointer}
+.drv.nl .dv-t1>.u-size:focus-visible{opacity:1;outline:2px solid currentColor}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock{justify-content:flex-start}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl){flex:0 0 clamp(182px,50%,232px)!important;height:clamp(182px,50%,232px)!important}
+.drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl){flex:0 0 clamp(262px,76%,336px)!important;height:clamp(262px,76%,336px)!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{gap:8px!important;padding:12px!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{justify-content:center!important;gap:10px!important}
+.drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{justify-content:space-between!important}
+.drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{justify-content:flex-start!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npr{display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;flex:0 0 auto!important;min-height:0!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-art.xl{flex:0 0 auto!important;width:56px!important;height:56px!important;min-height:0!important;max-height:56px!important;margin:0!important;border-radius:14px!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-npt{flex:1 1 0!important;min-width:0!important;text-align:left!important;padding-right:34px}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl{flex:0 0 auto!important;height:60px!important;min-height:0!important;margin:0!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl .dv-ctl>*{height:60px!important;min-height:0!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np :is(.dv-prog,.ux-sq,.ux-chb,.dv-nf,.dv-h), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np :is(.dv-prog,.ux-sq,.ux-chb,.dv-nf,.dv-h){display:none!important}
+.drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more :is(.ux-chb,.dv-nf,.dv-h,.ux-cht), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more :is(.ux-chb,.dv-nf,.dv-h,.ux-cht){display:none!important}
+.drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more .dv-ctl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more .dv-ctl{height:52px!important}
+.drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more .dv-ctl>*, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.has-more .dv-ctl>*{height:52px!important}
+.drv.nl .dv-dock .dv-t1 .dv-np.has-more, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np.has-more{display:flex!important;flex-direction:column!important}
+.drv.nl .dv-dock .dv-t1 .dv-np>.u-more, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl .dv-dock .dv-t1 .dv-np>.u-more{display:block;position:relative;z-index:4;flex:1 1 0;min-height:0;width:100%;overflow-y:auto;overscroll-behavior:contain;border-radius:16px;background:rgba(0,0,0,.34);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);padding:0 6px 6px;text-align:left;box-sizing:border-box}
+.u-more h4{position:sticky;top:0;z-index:1;margin:0 -6px;padding:9px 12px 6px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;background:#0c0a08;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.u-more h4 small{display:block;letter-spacing:0;text-transform:none;font-size:.82rem;font-weight:600;line-height:1.3;margin-top:2px}
+.u-more p{margin:8px 6px;font-size:.86rem;line-height:1.45;opacity:.8}
+.u-more button{display:flex;gap:9px;align-items:center;width:100%;min-height:46px;padding:5px 6px;border:0;border-radius:12px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.u-more button i{flex:none;width:1.7em;font-style:normal;font-size:.75rem;opacity:.6;text-align:right}
+.u-more button span{min-width:0;display:flex;flex-direction:column}
+.u-more button b{font-size:.9rem;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
+.u-more button small{font-size:.74rem;opacity:.65}
+.u-more button[aria-current]{background:rgba(245,165,36,.18);color:#ffd27d}
+.u-more button[aria-current] small,.u-more button[aria-current] i{opacity:.9}
+.drv .u-way{display:block;position:absolute;z-index:12;left:12px;bottom:12px;width:min(360px,calc(100% - var(--nlw,270px) - 48px));box-sizing:border-box;padding:13px 14px;border-radius:20px;color:#f4f4f5;background:rgba(18,20,26,.96);box-shadow:0 0 0 1px rgba(255,255,255,.16),0 18px 36px -14px #000;font:400 14px/1.4 var(--font,system-ui)}
+.drv[data-cs="left"] .u-way{left:auto;right:12px}
+.u-way p{margin:0 0 10px}
+.u-way div{display:flex;gap:8px;flex-wrap:wrap}
+.u-way button{min-height:44px;padding:0 16px;border:0;border-radius:22px;font:600 14px var(--font,system-ui);color:#f4f4f5;background:rgba(255,255,255,.1);cursor:pointer}
+.u-way button.go{color:#1a1206;background:#f5a524}
+}
+@media (orientation:portrait){
+.drv .u-way{display:block;position:absolute;z-index:12;left:10px;right:10px;bottom:10px;padding:12px;border-radius:18px;color:#f4f4f5;background:rgba(18,20,26,.96);box-shadow:0 0 0 1px rgba(255,255,255,.16);font:400 14px/1.4 var(--font,system-ui)}
+.u-way p{margin:0 0 10px}.u-way div{display:flex;gap:8px;flex-wrap:wrap}
+.u-way button{min-height:44px;padding:0 16px;border:0;border-radius:22px;font:600 14px var(--font,system-ui);color:#f4f4f5;background:rgba(255,255,255,.1)}
+.u-way button.go{color:#1a1206;background:#f5a524}
+}
+
 /* one card beside the map: the player and apps fill it; trip, speed, weather and what is ahead open in its place when asked for */
 .dv-glance,.dv-peekx{display:none}
 @media (orientation:landscape){
@@ -10203,12 +10250,27 @@ function ytFail(t,why,x){if(cur!==t)return;ytHide();t.fs='';eng=au;if(why==='153
   const m=FSM(why,x)||(ytBad?'Full songs can’t start from this page.':'Couldn’t play the full song.');
   if(clipsOk()){A.snack(m+' Playing the 30 s preview.',6500);clip(t);return}
   t.fs='fail';au.pause();A.snack(m+' Use Open in YouTube Music.',6500);sync()}
+/* In Umbra an album is played by the YouTube Music app itself, so one track runs into the next. d/OS finds that exact album and follows along. */
+function umAlb(){const H=window.UmbraHost;if(!H||!H.ytmAlbum||!H.ytm||!H.ytm()||!fsKey()||PQch!=='alb'||PQ.length<2)return null;const a=PQ[0].albId;return a&&PQ.every(t=>t.albId===a)?a:null}
+/* The same songs in the same order, or it isn't this album (some bands give several albums one name). */
+function albMatch(items,titles){const n=x=>ymNorm(x)||String(x||'').toLowerCase().trim();if(items.length!==titles.length)return null;const v=[];
+  for(let k=0;k<titles.length;k++){const s=obj(items[k].snippet),a=n(s.title),b=n(titles[k]),id=String(obj(s.resourceId).videoId||'');if(!a||!b||(a.indexOf(b)<0&&b.indexOf(a)<0)||!/^[\w-]{11}$/.test(id))return null;v.push(id)}return v}
+function ytAlbum(){const f=PQ[0],L=PQ.map(t=>t.title),key='ytl:'+f.albId,hit=cache().r[key];if(hit&&Array.isArray(hit.v)&&hit.v.length===L.length)return Promise.resolve(hit);
+  return net(key,async()=>{const j=await ytApiJ('search',{part:'snippet',type:'playlist',maxResults:'12',q:((f.by||'')+' '+(f.alb||'')).trim()});
+    const own=id=>id.indexOf('OLAK5uy_')===0,ids=arr(j.items).map(x=>String(obj(x.id).playlistId||'')).filter(id=>/^[\w-]{10,80}$/.test(id)).sort((a,b)=>own(b)-own(a));
+    for(const id of ids.slice(0,8)){let it=null;try{it=await ytApiJ('playlistItems',{part:'snippet',playlistId:id,maxResults:'50'})}catch(e){}
+      const v=it&&albMatch(arr(it.items),L);if(v){const r=cache().r;r[key]={list:id,v};cacheSave(r);return{list:id,v}}}
+    return null},3600000)}
+/* Tells Umbra what the next song belongs to, and hands back its video. */
+function umReady(t){const H=window.UmbraHost,tell=o=>{try{if(H&&H.ytmAlbum)H.ytmAlbum(o?JSON.stringify(o):'')}catch(e){}};
+  if(!umAlb()){tell(null);return ytFind(t)}
+  const L=PQ,k=qi;return ytAlbum().catch(()=>null).then(r=>{if(cur!==t||PQ!==L)return'';tell({album:t.alb||'',by:t.by||'',titles:L.map(x=>x.title),list:r?r.list:''});return r&&r.v[k]||ytFind(t)})}
 function playFull(t){const tok=++fsTok;au.pause();eng=au;t.fs='load';session();sync();const live=()=>tok===fsTok&&cur===t;
-  ytFind(t).then(y=>{if(!live())return;if(!y)return ytFail(t,'nf');t.yid=y;plMark(t,'YouTube video found');return ytOpen(y).then(()=>{if(!live())return;t.fs='on';eng=Y;session();sync();plDone(t,'audio started');},e=>{if(live())ytFail(t,String(e&&e.code||'x'))})},e=>{if(live())ytFail(t,odWhy(e),e&&(e.msg||e.status))})}
+  umReady(t).then(y=>{if(!live())return;if(!y)return ytFail(t,'nf');t.yid=y;plMark(t,'YouTube video found');return ytOpen(y).then(()=>{if(!live())return;t.fs='on';eng=Y;session();sync();plDone(t,'audio started');},e=>{if(live())ytFail(t,String(e&&e.code||'x'))})},e=>{if(live())ytFail(t,odWhy(e),e&&(e.msg||e.status))})}
 function clip(t){eng=au;ytHide();au.src=t.prev;const p=au.play();if(p&&p.catch)p.catch(()=>{A.snack('That preview couldn’t play here');sync()});session();sync()}
 function start(list,i,ch){PQ=list.slice();PQch=ch||'';qi=i;if(A.drvPick)A.drvPick();step(i,1,true)}
 function needKey(t){t.fs='need';eng=au;au.pause();ytHide();sync();fsDlg(t)}
-function step(j,s,x){const B=x?null:rateBad();while(PQ[j]&&(!PQ[j].prev||(B&&B.has(tKey(PQ[j])))))j+=s;const t=PQ[j];if(!t){if(cur)eng.pause();sync();return}qi=j;cur=t;t.fs='';recAdd(t);
+function step(j,s,x){const B=x?null:rateBad();while(PQ[j]&&((!PQ[j].prev&&!umAlb())||(B&&B.has(tKey(PQ[j])))))j+=s;const t=PQ[j];if(!t){if(cur)eng.pause();sync();return}qi=j;cur=t;t.fs='';recAdd(t);
   if(t.sample||t.ext||!t.id){clip(t);return}
   if(ytCan()&&!ytBad){
     if(!fsKey()){if(clipsOk()){clip(t)}else needKey(t);return}
@@ -10409,7 +10471,8 @@ function voicePlay(x,opt){x=unmask(x);x=String(x||'').replace(/^\s*(?:(?:hey|ok|
     /* music stays in this app: the whole song through the YouTube player, never a 30-second preview and never a hand-off to the YouTube Music app */
     if(t&&t.id&&t.prev&&web&&!(opt&&opt.inapp===false)){PLT={t:t,T0:T0,lg:lg};start([t],0);return{title:title,by:by,found:true,inapp:true,full:web,opened:false}}
     return{title:title,by:by,found:!!t,inapp:false,failed:true,nokey:!web,opened:false}})}
-A.aud={fpOpen:()=>fpOpen(),fpClose:()=>fpClose(),fpOn:()=>FP.on,rate:v=>rate(v),rated:()=>rateOf(cur),liked:likedList,playLiked,voice:voicePlay,warm,here:()=>(ytCan()&&!ytBad&&Date.now()>odBad&&!!fsKey()&&saved().fs!==false)||clipsOk(),openNow:()=>{if(cur&&cur.ext)extOpen()},recent,recentBooks,playRec,genres,lists,books,libBooks,curBook,playBook,canCast,full:fullSong,quick,lbPoll:()=>lbPoll(),chans:()=>orderedCh().filter(c=>!c.mine).slice(0,4).map(c=>({id:c.id,n:c.n,ic:c.ic||'music_note'})),now:()=>cur?{title:cur.title,by:cur.by||'',alb:cur.alb||'',img:cur.img||'',playing:cur.ext&&!cur.pv?extLive():!eng.paused,sample:!!cur.sample,full:cur.fs==='on'&&eng===Y,ext:cur.ext&&!cur.pv?cur.ext:'',canPv:!!cur.prev&&clipsOk(),need:cur.fs==='need',fail:cur.fs==='fail',id:cur.id}:null,toggle:()=>{if(!cur)return;if(cur.ext&&!cur.pv){extOpen();return}if(cur.fs==='load')return;if(cur.fs==='need'||cur.fs==='fail'){fullSong();return}eng.paused?eng.play():eng.pause()},next:()=>step(qi+1,1),prev:prevTrack,tick:tickUi,pos:()=>({t:eng.currentTime||0,d:eng.duration&&isFinite(eng.duration)?eng.duration:0,qi,paused:eng.paused}),seekBy,stop,duck,cast:()=>{if(canCast)au.remote.prompt().catch(()=>{})}};
+A.aud={queue:()=>({i:qi,list:PQ.map(t=>({id:t.id,title:t.title,by:t.by||'',secs:t.secs||0,albId:t.albId||0,alb:t.alb||''}))}),jump:i=>{if(PQ[i])step(i,1,true)},playList:(L,i)=>{warm();start(L,i,'alb')},
+  album:(id,t)=>dz('album/'+(+id)+'/tracks?limit=60').then(d=>(d.data||[]).map(x=>nTrk(Object.assign({},x,{artist:x.artist||{name:t&&t.by},album:{id:+id,title:t&&t.alb,cover_medium:t&&t.img,cover_xl:t&&t.big}}))).filter(Boolean)).then(L=>L.map(x=>Object.assign(x,{img:x.img||t&&t.img,big:x.big||t&&t.big}))),fpOpen:()=>fpOpen(),fpClose:()=>fpClose(),fpOn:()=>FP.on,rate:v=>rate(v),rated:()=>rateOf(cur),liked:likedList,playLiked,voice:voicePlay,warm,here:()=>(ytCan()&&!ytBad&&Date.now()>odBad&&!!fsKey()&&saved().fs!==false)||clipsOk(),openNow:()=>{if(cur&&cur.ext)extOpen()},recent,recentBooks,playRec,genres,lists,books,libBooks,curBook,playBook,canCast,full:fullSong,quick,lbPoll:()=>lbPoll(),chans:()=>orderedCh().filter(c=>!c.mine).slice(0,4).map(c=>({id:c.id,n:c.n,ic:c.ic||'music_note'})),now:()=>cur?{title:cur.title,by:cur.by||'',alb:cur.alb||'',img:cur.img||'',playing:cur.ext&&!cur.pv?extLive():!eng.paused,sample:!!cur.sample,full:cur.fs==='on'&&eng===Y,ext:cur.ext&&!cur.pv?cur.ext:'',canPv:!!cur.prev&&clipsOk(),need:cur.fs==='need',fail:cur.fs==='fail',id:cur.id}:null,toggle:()=>{if(!cur)return;if(cur.ext&&!cur.pv){extOpen();return}if(cur.fs==='load')return;if(cur.fs==='need'||cur.fs==='fail'){fullSong();return}eng.paused?eng.play():eng.pause()},next:()=>step(qi+1,1),prev:prevTrack,tick:tickUi,pos:()=>({t:eng.currentTime||0,d:eng.duration&&isFinite(eng.duration)?eng.duration:0,qi,paused:eng.paused}),seekBy,stop,duck,cast:()=>{if(canCast)au.remote.prompt().catch(()=>{})}};
 
 /* ---------- channels: what the strip shows, and what you can change ---------- */
 const CH=[
@@ -11430,7 +11493,7 @@ function whyRoute(i){const L=S.routes||[],R=L[i==null?S.ri:i];if(!R||L.length<2)
   const d=Math.round((R.dur-f.dur)/60),dd=R.dist-f.dist;return(d>=1?d+' min longer than the fastest':'About the same time as the fastest')+(dd<-400?', '+fdist(-dd)+' shorter':dd>400?', '+fdist(dd)+' farther':'')}
 /* ask both servers at once and keep the fastest of everything they offer. A reroute (fast) takes the first answer. */
 /* a route that starts from where you are going, not where you came from: the way you are heading is sent along, and only if no road fits that is it asked again without */
-function osrm(a,b,fast,via){const p=osrm0(a,b,fast,via);return a.hd==null?p:p.catch(()=>osrm0(Object.assign({},a,{hd:null}),b,fast,via))}
+function osrm(a,b,fast,via){b=wayAim(b);const p=osrm0(a,b,fast,via);return a.hd==null?p:p.catch(()=>osrm0(Object.assign({},a,{hd:null}),b,fast,via))}
 function osrm0(a,b,fast,via){fast=fast||!!(via&&via.length);return new Promise((res,rej)=>{let L=[],n=0,fin=0,tm=0;
   const done=()=>{if(fin)return;fin=1;clearTimeout(tm);if(!L.length)return rej(new Error('no route'));L.sort((p,q)=>p.dur-q.dur);const out=[];L.forEach(r=>{if(!out.some(o=>sameRt(o,r)))out.push(r)});res(out.slice(0,3))};
   OSRMS.forEach(h=>osrmOne(h,a,b,via).then(r=>{L=L.concat(r);if(fast)done();else if(!tm)tm=setTimeout(done,2500)},()=>{}).then(()=>{if(++n>=OSRMS.length)done()}))})}
@@ -12255,7 +12318,7 @@ function choose(i){if(!S.routes[i])return;S.ri=i;MV.route=S.routes[i];paintAll()
 function begin(sim){const R=S.routes[S.ri];if(!R||!S.dest)return;try{ttReset()}catch(_){}if(!sim&&!TSY.display)setTimeout(()=>{try{fuelAsk()}catch(_){}},3500);S.drop=null;S.logged=false;tsReset();S.R=R;R.k=0;R.kd=0;R.idx=0;R.from=0;R.prog=0;R.rem=R.dist;R.remT=R.dur;S.mode='nav';MV.ub=0;S.arr=false;S.said={};S.off=0;MV.route=R;if(!sim){try{tripSave(true)}catch(_){}}try{chipsSync()}catch(_){}MV.alts=[];MV.follow=true;MV.idle=0;MV.userMoved=true;MV.go=Date.now();JK.h=JK.b=JK.w=JK.wa=JK.fr=0;JK.n=JK.t=JK.s=JK.hf=JK.lf=JK.dcs=0;JK.sv=0;JK.at=Date.now();MV.pm=false;try{preWarm()}catch(_){}MV.rs=null;MV.fo=null;MV.hv=null;MV.zi=null;G.sps=null;try{const b0=routeHdAt(R,0,0);if(b0!=null){G.hs=b0;MV.th=b0*Math.PI/180}}catch(_){}
   addRecent(S.dest);lock();turn(T2,nlOn()?4:1);paintAll();try{const m=Q('.dv-map'),t2=Q('.dv-t2');if(m&&!S.full){const r=m.getBoundingClientRect(),r2=t2?t2.getBoundingClientRect():r;if(r.top<0||r.bottom>innerHeight||r2.bottom>innerHeight-84)m.scrollIntoView({block:'start',behavior:'smooth'})}}catch(_){}if(sim)simDrive(R);else{startGps(true);if(G.lat!=null){track();follow()}else{const q=proj(R.ll[0][0],R.ll[0][1]);MV.tcx=q.x;MV.tcy=q.y;MV.tz=16}}
   if(!sim)speak('Starting directions to '+S.dest.n);kick()}
-function endTrip(){try{TSY.end()}catch(_){}try{ttReset()}catch(_){}try{ahReset()}catch(_){}try{if(S.mode==='nav')logTrip()}catch(_){}try{store.set(TRK,null);chipsSync()}catch(_){}reqS++;S.mode='idle';S.R=null;S.routes=[];S.dest=null;S.stops=[];S.drop=null;banOpen(false,true);S.arr=false;try{svChip()}catch(_){}S.said={};S.note='';S.q='';MV.route=null;MV.alts=[];MV.th=0;MV.tay=.5;MV.follow=true;if(G.sim){clearInterval(G.sim.t);G.sim=null;G.lat=null;G.sp=null;G.hd=null;if(!watch&&G.want)startGps(true)}
+function endTrip(){try{visTick();visEnd();VIS=null}catch(_){}try{TSY.end()}catch(_){}try{ttReset()}catch(_){}try{ahReset()}catch(_){}try{if(S.mode==='nav')logTrip()}catch(_){}try{store.set(TRK,null);chipsSync()}catch(_){}reqS++;S.mode='idle';S.R=null;S.routes=[];S.dest=null;S.stops=[];S.drop=null;banOpen(false,true);S.arr=false;try{svChip()}catch(_){}S.said={};S.note='';S.q='';MV.route=null;MV.alts=[];MV.th=0;MV.tay=.5;MV.follow=true;if(G.sim){clearInterval(G.sim.t);G.sim=null;G.lat=null;G.sp=null;G.hd=null;if(!watch&&G.want)startGps(true)}
   try{if(A.voice)A.voice.stop();else if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}if(!S.full&&!modeOn())unlock();if(!T2.user)turn(T2,T2.def());paintAll();if(G.lat!=null){const q=proj(G.lat,G.lon);MV.tcx=q.x;MV.tcy=q.y;MV.tz=15.5}kick()}
 /* a demo drive along the chosen route, so you can see the screen work without leaving the couch */
 function simDrive(R){stopGps();const v=15.5,pts=R.ll,cum=R.cum;let dist=0;G.sim={t:0};G.st='on';G.trip=0;TS.d0=0;G.last=null;
@@ -12523,6 +12586,7 @@ const LGK='pa-dev-drvlog';
 const TLOG=()=>{const v=store.get(LGK,[]);return Array.isArray(v)?v.filter(x=>x&&typeof x==='object'&&isFinite(x.t)).slice(0,200):[]};
 function logTrip(){if(S.logged||G.sim||!S.dest)return;const drv=Math.max(0,(G.trip||0)-TS.d0);if(!S.arr&&drv<300)return;S.logged=true;
   const R=S.R,g=[];if(R&&R.ll&&R.ll.length>1){const n=Math.min(40,R.ll.length);for(let i=0;i<n;i++){const p=R.ll[Math.round(i*(R.ll.length-1)/(n-1))];g.push([+p[0].toFixed(4),+p[1].toFixed(4)])}}
+  try{smoothLog()}catch(_){}
   const L=TLOG();L.unshift({t:Date.now(),to:String(S.dest.n||'').slice(0,60),d:Math.round(S.arr&&R?R.dist:drv),s:Math.round((Date.now()-TS.t0)/1000),mx:+TS.max.toFixed(1),av:TS.mv>15&&G.trip>60?+(drv/TS.mv).toFixed(1):0,ok:S.arr?1:0,g});store.set(LGK,L.slice(0,100))}
 function thumb(g){if(!Array.isArray(g)||g.length<2)return'';let a=1e9,b=-1e9,c=1e9,d=-1e9;g.forEach(p=>{a=Math.min(a,p[0]);b=Math.max(b,p[0]);c=Math.min(c,p[1]);d=Math.max(d,p[1])});
   const k=Math.cos((a+b)/2*Math.PI/180),w=Math.max(1e-5,(d-c)*k),h=Math.max(1e-5,b-a),s=Math.min(48/w,32/h),ox=(56-w*s)/2,oy=(40-h*s)/2;
@@ -12807,7 +12871,7 @@ function nbCat(k){if(!NBK.includes(k)||k===NB.k)return;NB.k=k;store.set('pa-dev-
 function nbPick(i){const x=NB.L&&NB.L[i];if(!x)return;if(S.mode==='nav'){mapsGo(dirTo(x.lat.toFixed(6)+','+x.lon.toFixed(6)),'directions');return}pickPlace({n:x.n,s:x.s,lat:x.lat,lon:x.lon})}
 function nbMaps(i){const x=NB.L&&NB.L[i];if(x)mapsGo(dirTo(x.lat.toFixed(6)+','+x.lon.toFixed(6)),'directions')}
 function paintAll(){const d=Q('.drv');if(!d)return;d.dataset.m=S.mode;paintBan();paintEta();const t=Q('.dv-top');if(t)t.hidden=S.mode==='nav';
-  const q=$('dv-q');if(q&&document.activeElement!==q)q.value=S.mode==='idle'?S.q:(S.dest?S.dest.n:S.q);sbSync();syncPins();msg();recenterBtn();chipFade();setTimeout(chipFade,120);svChip();d3Sync();dropFill();rwLoad();ahLoad();if(S.mode!=='nav')MV.dp=null;wake()}
+  const q=$('dv-q');if(q&&document.activeElement!==q)q.value=S.mode==='idle'?S.q:(S.dest?S.dest.n:S.q);sbSync();syncPins();msg();recenterBtn();chipFade();setTimeout(chipFade,120);svChip();d3Sync();dropFill();rwLoad();ahLoad();if(S.mode!=='nav')MV.dp=null;wake();try{cszSync();wayCard()}catch(_){}}
 function recenterBtn(){const b=Q('[data-dv="loc"]');if(b)b.classList.toggle('on',!MV.follow&&G.lat!=null)}
 /* the map's buttons fade away when it hasn't been touched for a few seconds, and come back at a touch */
 function wake(){const m=Q('.dv-map');if(!m)return;const was=m.classList.contains('quiet');m.classList.remove('quiet');if(was)dxSync();clearTimeout(S.qT);if(!prefs().fade)return;
@@ -13098,7 +13162,7 @@ function parkHere(ev){ev=ev||{};const good=(a,b)=>isFinite(a)&&isFinite(b)&&Math
   try{navigator.geolocation.getCurrentPosition(q=>{if(got)return;got=1;clearTimeout(to);parkFlash(parkSave(q.coords.latitude,q.coords.longitude,'gps',q.coords.accuracy))},fall,{enableHighAccuracy:true,timeout:9000,maximumAge:20000});to=setTimeout(fall,10500)}catch(_){fall()}}
 function parkForget(){try{store.set(PKK,null)}catch(_){}try{syncPins()}catch(_){}try{chipsSync()}catch(_){}try{kick()}catch(_){}}
 function phPend(){if(PLK.pend&&Q('.drv')){const e=PLK.pend;PLK.pend=null;if((e.k==='call'||e.k==='text')&&e.at&&Date.now()-e.at>120000)return;setTimeout(()=>{try{phDo(e)}catch(_){}},800)}}
-function npFill(){const e=Q('.dv-np');if(!e)return;const n=A.aud&&A.aud.now(),k=n?String(n.title||''):'';if(n&&n.playing&&alNow()){try{A.alib.clear()}catch(_){}return}e.classList.toggle('pl',!!n||!!alNow());e.classList.toggle('bk',!n&&!!alNow());e.innerHTML=np();if(A.aud&&A.aud.tick)A.aud.tick();if(e._k!=null&&k&&e._k!==k)pingFace(T1,'np');e._k=k}
+function npFill(){const e=Q('.dv-np');if(!e)return;const n=A.aud&&A.aud.now(),k=n?String(n.title||''):'';if(n&&n.playing&&alNow()){try{A.alib.clear()}catch(_){}return}e.classList.toggle('pl',!!n||!!alNow());e.classList.toggle('bk',!n&&!!alNow());e.innerHTML=np();try{cszSync();moreFill()}catch(_){}if(A.aud&&A.aud.tick)A.aud.tick();if(e._k!=null&&k&&e._k!==k)pingFace(T1,'np');e._k=k}
 A.drvPick=()=>{if(A.drvOn&&!A.drvOn())return;turn(T1,0)};
 A.drvSync=()=>{try{miniFill()}catch(_){}if(!Q('.dv-np'))return;npFill();if(AP.v)appsFill();syncFaces(T1);const n=(A.aud&&A.aud.now())||alNow();
   if(n&&!T1.seen){T1.seen=true;if(!T1.user&&T1.fi!==0)faceTo(T1,0)}if(!n)T1.seen=false};
@@ -13298,6 +13362,7 @@ function setDlg0(){const p=prefs();
     </details>
     <details class="dv-more"><summary>Performance</summary>
     <div class="setting"><span>Map smoothness<small id="dv-jk">${jkText()}</small></span></div>
+    ${learnedHtml()}
     <label class="setting"><span>Lite mode<small>For an old tablet or a slow phone. Tiles fade instead of turning in 3D, no blur or animation, and a flat map at a lighter frame rate. Everything still works.</small></span><input type="checkbox" class="switch" id="dv-lite" ${p.lite?'checked':''}></label>
     </details>
     ${A.bridge?A.bridge.fold(phoneExtra()):''}
@@ -13345,7 +13410,7 @@ function setDlg0(){const p=prefs();
      ds(b){setPref({side:b.dataset.v==='left'?'left':'right'});const d=Q('.drv');if(d)d.dataset.side=prefs().side;setDlg()},
      dm(b){setPref({map:b.dataset.v});if(Q('.drv')){setSrc();const l=Q('[data-dv="layer"]');if(l)l.setAttribute('aria-label','Map type: '+(MAPS[prefs().map]||MAPS.google)[0])}setDlg()},
      'change:dv-gps'(t){setGps(t.checked);if(t.checked){G.told=0;startGps(true)}else if(!modeOn()){G.want=false;stopGps();if(!G.sim){G.lat=null;G.sp=null;G.st='off'}paintSpeed();recenterBtn();kick()}else{syncDm();A.snack('Drive mode is on, so GPS stays on. Turn Drive mode off first.')}},
-     'change:dv-dm'(t){driveMode(t.checked)},'change:dv-ret'(t){try{A.bridge.ret(t.checked)}catch(_){}},'change:dv-phq'(t){setPref({ph:t.checked});if(!t.checked)phHide(true);setDlg()},'change:dv-fade'(t){setPref({fade:t.checked});wake()},'change:dv-tilt'(t){setPref({tilt:t.checked});d3Sync()},'change:dv-b3'(t){setPref({b3:t.checked});kick()},'change:dv-mz'(t){setPref({mz:t.checked});MV.zo=null},'change:dv-am'(t){setPref({am:t.checked?'on':'off'});try{paintSpeed()}catch(_){}},'change:dv-fl'(t){setPref({fl:t.checked});if(!t.checked){landUndo()}else landTry()},'change:dv-mp'(t){setPref({mp:t.checked});miniFill()},'change:dv-lite'(t){setPref({lite:t.checked});liteSync()},'change:dv-qr0'(t){qrSave()},'change:dv-qr1'(t){qrSave()},'change:dv-qr2'(t){qrSave()},parkme(){parkHere({});setTimeout(setDlg,1400)},parkforget(){parkForget();setDlg()},'change:dv-key'(t){store.set(YK,t.value.trim().slice(0,100))},
+     'change:dv-dm'(t){driveMode(t.checked)},'change:dv-ret'(t){try{A.bridge.ret(t.checked)}catch(_){}},'change:dv-phq'(t){setPref({ph:t.checked});if(!t.checked)phHide(true);setDlg()},'change:dv-fade'(t){setPref({fade:t.checked});wake()},'change:dv-tilt'(t){setPref({tilt:t.checked});d3Sync()},'change:dv-b3'(t){setPref({b3:t.checked});kick()},'change:dv-mz'(t){setPref({mz:t.checked});MV.zo=null},'change:dv-am'(t){setPref({am:t.checked?'on':'off'});try{paintSpeed()}catch(_){}},'change:dv-fl'(t){setPref({fl:t.checked});if(!t.checked){landUndo()}else landTry()},'change:dv-mp'(t){setPref({mp:t.checked});miniFill()},'change:dv-lite'(t){setPref({lite:t.checked});liteSync()},'change:dv-qr0'(t){qrSave()},'change:dv-qr1'(t){qrSave()},'change:dv-qr2'(t){qrSave()},parkme(){parkHere({});setTimeout(setDlg,1400)},parkforget(){parkForget();setDlg()},waysforget(){store.set(WAYK,{});driveTell();setDlg()},'change:dv-key'(t){store.set(YK,t.value.trim().slice(0,100))},
      'change:dv-vox'(t){setPref({vox:t.checked});if(t.checked)speak('Voice directions are on')},
      'change:dv-gx'(t){setPref({gx:t.checked})},
      dac(b){setPref({acc:b.dataset.v});applyAcc();setDlg()},
@@ -13468,6 +13533,97 @@ function favLoad(){if(G.lat==null||S.mode==='nav')return;const P=places(),now=Da
   ['home','work'].forEach(k=>{if(P[k])T.push([feK(k),()=>geocode(P[k]).then(L=>L[0])])});
   recents().slice(0,2).forEach(x=>{const k=x.lat.toFixed(4)+','+x.lon.toFixed(4);T.push([feK(k),()=>Promise.resolve(x)])});
   T.forEach(t=>{t[1]().then(d=>{if(!d||!isFinite(d.lat)||!isFinite(d.lon))return;return etaOne(here,d).then(r=>{FE[t[0]]={min:Math.max(1,Math.round(r.dur/60)),t:Date.now()};if(Q('.dv-al'))alFill()})}).catch(()=>{})})}
+/* ---------- the card beside the map comes in three sizes: a tap on an empty part of it goes mid, large, small ---------- */
+const CSZ='pa-dev-csz',SZN={s:'small',m:'mid size',l:'large'},SZNEXT={s:'m',m:'l',l:'s'};
+const csz=()=>{const v=store.get(CSZ,'m');return SZN[v]?v:'m'};
+const SZICO={up:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg>',down:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v7M12 21v-7M7 5l5 5 5-5M7 19l5-5 5 5"/></svg>'};
+function cszSync(){const d=Q('.drv');if(!d)return;const v=csz();if(d.dataset.csz!==v)d.dataset.csz=v;const t=d.querySelector('.dv-t1');if(!t)return;let b=t.querySelector(':scope>.u-size');
+  if(!b){b=document.createElement('button');b.type='button';b.className='u-size';t.appendChild(b)}if(b._v!==v){b._v=v;b.innerHTML=v==='l'?SZICO.down:SZICO.up;b.setAttribute('aria-label','The card is '+SZN[v]+'. Make it '+SZN[SZNEXT[v]])}}
+function cszSet(v){store.set(CSZ,v);cszSync();moreFill();requestAnimationFrame(()=>{try{layoutTile(T1);layoutTile(T2)}catch(_){}window.dispatchEvent(new Event('resize'));kick()});setTimeout(()=>{try{layoutTile(T1);moreFill(true);paintAll()}catch(_){}},560)}
+let CDOWN=null;document.addEventListener('pointerdown',e=>{CDOWN=[e.clientX,e.clientY]},true);
+document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;const tile=t.closest('.drv.nl .dv-t1');if(!tile||innerWidth<=innerHeight)return;
+  if(!t.closest('.u-size')){if(t.closest('button,a,input,select,label,[role=button],[role=slider],[role=tab],.u-more,.dv-dots'))return;if(CDOWN&&Math.hypot(e.clientX-CDOWN[0],e.clientY-CDOWN[1])>10)return}
+  e.preventDefault();cszSet(SZNEXT[csz()])});
+/* the large card's right side: the album or queue for music, the chapters for a book */
+const MORE={key:'',top:0,alb:{}},clk=sec=>Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0');
+const mrow=(attr,on,num,title,sub)=>`<button type="button" ${attr}${on?' aria-current="true"':''}><i>${num}</i><span><b>${esc(title)}</b>${sub?`<small>${esc(sub)}</small>`:''}</span></button>`;
+function moreData(){const al=alNow(),n=A.aud&&A.aud.now&&A.aud.now();
+  if(al&&!n){const c=A.uChaps&&A.uChaps();if(c&&c.l&&c.l.length)return{key:'b'+al.i+':'+c.at,html:`<h4>Chapters<small>${c.at>=0?(c.at+1)+' of '+c.l.length:c.l.length}</small></h4>`+c.l.map((x,k)=>mrow(`data-ucd="${k}"`,k===c.at,k+1,x[0],k===c.at?'On now':Math.max(1,Math.round(x[1]/60000))+' min')).join('')};
+    return{key:'bw',html:`<h4>Chapters</h4><p>${/^UMBRA/.test(al.i)?'Umbra can’t tell which of your books this is, so it can’t list the chapters.':'Getting the chapters…'}</p>`}}
+  if(!n)return null;
+  if(n.ext)return{key:'x',html:'<h4>Track list</h4><p>The YouTube Music app doesn’t share its list. Start the album from Audio and it shows here.</p>'};
+  const q=A.aud.queue?A.aud.queue():{i:-1,list:[]};
+  if(q.list.length>1){const f=q.list[0],same=f.albId&&q.list.every(t=>t.albId===f.albId);
+    return{key:'q'+q.i+':'+q.list.length+':'+f.id,html:`<h4>${same?'Album':'Up next'}<small>${same?esc(f.alb):(q.i+1)+' of '+q.list.length}</small></h4>`+q.list.map((t,k)=>mrow(`data-uq="${k}"`,k===q.i,k+1,t.title,same?(t.secs?clk(t.secs):''):t.by)).join('')}}
+  const t=q.list[q.i>=0?q.i:0];if(!t||!t.albId||!A.aud.album)return{key:'n',html:'<h4>Track list</h4><p>Play an album or a channel and its songs show here.</p>'};
+  const a=MORE.alb[t.albId];
+  if(a===undefined){MORE.alb[t.albId]=null;A.aud.album(t.albId,t).then(L=>{MORE.alb[t.albId]=L;moreFill()},()=>{MORE.alb[t.albId]=false;moreFill()})}
+  if(!a||!a.length)return{key:'w'+t.albId+a,html:`<h4>Album<small>${esc(t.alb)}</small></h4><p>${a===false||(a&&!a.length)?'Couldn’t load this album’s songs.':'Getting the songs…'}</p>`};
+  return{key:'a'+t.albId+':'+t.id,html:`<h4>Album<small>${esc(t.alb)}</small></h4>`+a.map((x,k)=>mrow(`data-ua="${k}" data-al="${t.albId}"`,x.id===t.id,k+1,x.title,x.secs?clk(x.secs):'')).join('')}}
+function moreFill(recentre){const d=Q('.drv'),f=d&&d.querySelector('.dv-np');if(!f)return;let box=f.querySelector(':scope>.u-more');
+  const big=d.classList.contains('nl')&&csz()==='l'&&innerWidth>innerHeight,m=big?moreData():null;
+  if(!m){if(box)box.remove();f.classList.remove('has-more');return}
+  if(!box){box=document.createElement('div');box.className='u-more';box.tabIndex=0;box.addEventListener('scroll',()=>{MORE.top=box.scrollTop},{passive:true});f.appendChild(box)}f.classList.add('has-more');
+  if(box._h!==m.html){box._h=m.html;box.innerHTML=m.html}
+  if(MORE.key!==m.key||recentre){MORE.key=m.key;const c=box.querySelector('[aria-current]');if(c&&box.clientHeight){box.scrollTop+=c.getBoundingClientRect().top-box.getBoundingClientRect().top-Math.max(30,box.clientHeight*.3);MORE.top=box.scrollTop}}else box.scrollTop=MORE.top}
+A.uMore=moreFill;
+document.addEventListener('click',e=>{const t=e.target&&e.target.closest&&e.target.closest('.u-more [data-uq],.u-more [data-ua]');if(!t)return;
+  if(t.dataset.uq!=null)A.aud.jump(+t.dataset.uq);else{const L=MORE.alb[t.dataset.al];if(L)A.aud.playList(L,+t.dataset.ua)}setTimeout(npFill,300)});
+
+/* ---------- what Drive picks up: the way you really go in, and how smoothly the map ran. It stays on this device ---------- */
+const WAYK='pa-dev-ways',SMK='pa-dev-smooth',SMNO='pa-dev-smooth-no';
+const wayAll=()=>obj(store.get(WAYK,null)),wayKey=d=>(+d.lat).toFixed(4)+','+(+d.lon).toFixed(4);
+const apart=(a,b)=>Math.hypot((b[0]-a[0])*110540,(b[1]-a[1])*111320*Math.cos(a[0]*Math.PI/180));
+const wayOf=d=>d&&isFinite(d.lat)?wayAll()[wayKey(d)]||null:null;
+function waySave(k,w){const a=wayAll();if(w)a[k]=w;else delete a[k];Object.keys(a).sort((x,y)=>(a[y].t||0)-(a[x].t||0)).slice(40).forEach(x=>delete a[x]);store.set(WAYK,a);driveTell()}
+/* the spot to aim for, when you have gone in another way twice running */
+function wayAsk(w){const v=w&&w.v||[],a=v[v.length-1],b=v[v.length-2];return a&&b&&a.d&&b.d&&apart(a.p,b.p)<90&&!(w.no&&apart(w.no,a.p)<150)?a.p:null}
+/* routing aims at the spot you really stop, once you've said yes */
+function wayAim(b){const w=wayOf(b);return w&&w.use?Object.assign({},b,{lat:w.use[0],lon:w.use[1]}):b}
+/* where a visit ended: the longest stop near the place. Reaching the planned end counts as the usual way */
+function waySpot(pts,d,end){const runs=[];let r=null;pts.forEach(p=>{if(p[2]<2.5){if(r&&apart(r.p,p)<30)r.t1=p[3];else runs.push(r={p,t0:p[3],t1:p[3]})}else r=null});
+  const long=runs.filter(x=>x.t1-x.t0>=6000);if(!long.length)return null;
+  const at=end&&long.find(x=>apart(x.p,end)<45);if(at)return{p:at.p,d:false};
+  const near=long.filter(x=>apart(x.p,d)<250),best=(near.length?near:long).reduce((a,b)=>b.t1-b.t0>=a.t1-a.t0?b:a);
+  return{p:best.p,d:!!end&&apart(best.p,end)>80}}
+let VIS=null;
+function visStart(k,n,d){VIS={k,n,d,end:null,p:[],done:false}}
+function visFeed(lat,lon,sp,now){if(!VIS||VIS.done)return;const far=apart(VIS.d,[lat,lon]);
+  if(far>600){if(VIS.p.length)visEnd();return}if(far>450)return;VIS.p.push([lat,lon,sp||0,now]);if(VIS.p.length>900)VIS.p.shift();
+  /* parked: three minutes without moving */
+  const f=VIS.p[0];if(now-f[3]>=180000){const rec=VIS.p.filter(x=>now-x[3]<=180000);if(rec.every(x=>apart(x,[lat,lon])<30))visEnd()}}
+function visEnd(){const v=VIS;if(!v||v.done)return;v.done=true;const s=waySpot(v.p,v.d,v.end);if(!s)return;
+  const w=wayAll()[v.k]||{v:[]};w.n=v.n;w.t=Date.now();w.v=(w.v||[]).concat({t:w.t,p:[+s.p[0].toFixed(5),+s.p[1].toFixed(5)],d:s.d}).slice(-5);waySave(v.k,w);setTimeout(wayCard,800)}
+function visTick(){if(S.mode==='nav'&&S.dest&&!G.sim&&!TSY.display){const k=wayKey(S.dest);if(!VIS||VIS.k!==k){visEnd();visStart(k,String(S.dest.n||'').slice(0,60),[S.dest.lat,S.dest.lon])}
+    const R=S.R;if(R&&R.ll&&R.ll.length&&!VIS.done)VIS.end=R.ll[R.ll.length-1];
+    if(G.lat!=null&&!(G.acc>40))visFeed(G.lat,G.lon,G.sp,Date.now())}
+  else if(VIS){visEnd();VIS=null}}
+setInterval(()=>{try{visTick()}catch(_){}},2000);
+/* a drive's smoothness, kept so a rough run of them can be noticed */
+function smoothLog(){if(G.sim)return;jkSave();const j=store.get('pa-drv-jk',null);if(!j||(j.fr||0)<600)return;const L=store.get(SMK,[]);L.push({t:Date.now(),h:j.h||0,b:j.b||0,w:j.w||0,l:S.lite?1:0});store.set(SMK,L.slice(-8));driveTell()}
+function smoothTip(){if(prefs().lite===true)return null;if(Date.now()-(store.get(SMNO,0)||0)<30*86400000)return null;const L=store.get(SMK,[]).slice(-3);
+  return L.length===3&&L.every(x=>!x.l&&x.h>=5)?{n:L.reduce((a,x)=>a+x.h,0)}:null}
+/* the one card that asks: only when parked, and only when there is something */
+function wayCard(){const d=Q('.drv');if(!d)return;let c=d.querySelector('.u-way');let h='',k='';
+  const parked=!(G.sp>1.5),look=S.mode==='preview'||S.mode==='idle';
+  if(look&&parked){
+    if(S.mode==='preview'&&S.dest){const w=wayOf(S.dest);k=wayKey(S.dest);
+      if(w&&wayAsk(w))h=askHtml(w);else if(w&&w.use)h=`<p>Going in your way: the route aims for where you usually stop.</p><div><button type="button" data-way="pin">Use the pin</button></div>`}
+    else if(S.mode==='idle'){const a=wayAll(),key=Object.keys(a).filter(x=>wayAsk(a[x])&&Date.now()-a[x].t<1800000).sort((x,y)=>a[y].t-a[x].t)[0];if(key){k=key;h=askHtml(a[key])}}
+    if(!h){const s=smoothTip();if(s)h=`<p>Your last 3 drives stuttered (${s.n} stalls). Lite mode should smooth the map.</p><div><button type="button" class="go" data-way="lite">Turn on Lite</button><button type="button" data-way="nolite">Not now</button></div>`}}
+  if(!h){if(c)c.remove();return}if(!c){c=document.createElement('section');c.className='u-way';c.setAttribute('aria-live','polite');d.appendChild(c)}c.dataset.k=k;if(c._h!==h){c._h=h;c.innerHTML=h}}
+const askHtml=w=>`<p>You went in a different way to <b>${esc(w.n)}</b> the last 2 times.</p><div><button type="button" class="go" data-way="use">Use my way</button><button type="button" data-way="keep">Keep the pin</button></div>`;
+document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('.u-way [data-way]');if(!b)return;const k=b.closest('.u-way').dataset.k,a=b.dataset.way;
+  if(a==='lite'){setPref({lite:true});liteSync();A.snack('Lite mode is on. It’s under Drive settings, Performance.')}
+  else if(a==='nolite')store.set(SMNO,Date.now());
+  else{const w=wayAll()[k];if(w){const p=wayAsk(w);
+      if(a==='use'){w.use=p;w.no=null;w.v=[]}else if(a==='keep'){w.no=p;w.v=[]}else if(a==='pin'){w.no=w.use;w.use=null;w.v=[]}waySave(k,w);if(S.mode==='preview'&&a!=='keep')preview()}}
+  wayCard()});
+function driveTell(){const H=window.UmbraHost;if(!H||!H.driveLearned)return;try{const a=Object.values(wayAll());H.driveLearned(JSON.stringify({drives:store.get(SMK,[]).slice(-5),ways:a.filter(w=>w.use).map(w=>w.n).slice(0,10),ask:a.filter(w=>wayAsk(w)).map(w=>w.n).slice(0,3),lite:prefs().lite===true,tip:smoothTip()?1:0}))}catch(_){}}
+setTimeout(driveTell,4000);
+function learnedHtml(){const a=wayAll(),L=Object.values(a).filter(w=>w.use||wayAsk(w));
+  return`<div class="setting"><span>Ways in<small>${L.length?L.map(w=>esc(w.n)+(w.use?' (going your way)':' (asking next time)')).join('<br>'):'None yet. If you go into a place a different way twice running, Drive asks whether to route you that way.'}</small></span>${L.length?'<button class="btn text" data-act="waysforget">Forget</button>':''}</div>`}
+A.drvLearnT={visStart,visFeed,visEnd,visEndAt:e=>{if(VIS)VIS.end=e},wayOf,wayAsk:d=>{const w=wayOf(d);return w&&wayAsk(w)},wayAim,wayCard,smoothTip,driveTell};
 const TRK='pa-dev-drvtrip';
 function tripSave(force){if(S.mode!=='nav'||!S.R||!S.dest||S.arr||G.sim)return;const now=Date.now();if(!force&&now-(TS.sv||0)<15000)return;TS.sv=now;
   try{if(!S.R.raw)return;const raw=JSON.stringify(S.R.raw);if(raw.length>700000){store.set(TRK,null);return}
@@ -23216,7 +23372,8 @@ const chapAt=n=>{const c=mine(n);return c&&c.at>=0?c.l[c.at]:null};
 const span=ms=>{const m=Math.round(ms/60000),h=Math.floor(m/60);return m<1?'under a min':h?h+' h '+(m%60)+' min':m+' min'};
 /* Umbra says how far into the chapter it is (p) and how fast it's playing (s); between messages the page keeps count */
 function far(n){const c=mine(n),h=chapAt(n);if(!h||c.p==null||c.p<0)return null;const p=Math.min(h[1],c.p+(going(n)&&c.s!==0?(Date.now()-c.t)*(c.s||1):0));return{p,d:h[1],f:h[1]?p/h[1]:0,left:Math.max(0,h[1]-p)}}
-function got(m){try{if(!m||!Array.isArray(m.l))return;const n=now();if(n&&n.i===m.i){cur=Object.assign({},m,{t:Date.now()});paint();if(PAN)fillPanel()}}catch(e){}}
+let asked=0;A.uChaps=()=>{const n=now();if(!n)return null;const c=mine(n);if(Date.now()-asked>(c?20000:8000)){asked=Date.now();ask()}return c};
+function got(m){try{if(!m||!Array.isArray(m.l))return;const n=now();if(n&&n.i===m.i){cur=Object.assign({},m,{t:Date.now()});paint();if(PAN)fillPanel();if(A.uMore)A.uMore()}}catch(e){}}
 /* Umbra's messages pass through here on their way to its own bridge */
 try{let real=window.__umbraChaps;Object.defineProperty(window,'__umbraChaps',{configurable:true,get:()=>m=>{got(m);if(real)real(m)},set(f){real=f}})}catch(e){}
 const ask=()=>{const n=now();if(n&&!/^UMBRA/.test(n.i)&&H().audChaps)try{H().audChaps(n.i)}catch(e){}};
