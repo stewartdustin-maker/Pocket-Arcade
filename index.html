@@ -6089,6 +6089,7 @@ body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.au-fpon #u-dock,body.t-umbra.t-umbr
 .ud-c{flex:none;width:50px;height:50px;border-radius:14px;overflow:hidden;display:grid;place-items:center;background:var(--um-tint);color:var(--um-a)}.ud-c img{width:100%;height:100%;object-fit:cover}
 .ud-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.ud-m b{font:500 .95rem/1.2 var(--font);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ud-m small{font-size:.78rem;color:var(--um-m);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ud-m .au-bar{display:block;margin-top:2px;width:100%}
 .ud-b{flex:none;width:48px;height:48px;padding:0;border-radius:17px;border:1px solid var(--um-line);background:var(--um-btn);color:var(--um-t);display:grid;place-items:center;font:500 .95rem var(--font-display);cursor:pointer}.ud-b.big{background:var(--um-a);border-color:var(--um-a);color:var(--um-ink)}.ud-b svg{width:26px;height:26px}
+.ud-b.ud-x{width:34px;border:0;background:none;color:var(--um-m2)}.ud-b.ud-x svg{width:20px;height:20px}
 body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .au-ytw:not(.mute):not(.pip){bottom:calc(184px + env(safe-area-inset-bottom,0px))}body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.u-sheet .au-ytw:not(.mute){z-index:160;top:calc(84px + env(safe-area-inset-top,0px));bottom:auto!important;left:50%;right:auto;transform:translateX(-50%);width:min(360px,calc(100vw - 40px))}
 /* Now playing, 2: the full page */
 #u-np{position:fixed;inset:0;z-index:150;display:flex;flex-direction:column;box-sizing:border-box;padding:calc(10px + env(safe-area-inset-top,0px)) 20px calc(18px + env(safe-area-inset-bottom,0px));background:#08090b;color:var(--um-t);font-family:var(--font);overflow:hidden;animation:uxup .28s cubic-bezier(.2,.8,.2,1)}
@@ -6354,7 +6355,7 @@ body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.u-run .al-rb:has([data-alr=pause]) 
 .drv.nl .dv-t1>.u-size{display:grid;place-items:center;position:absolute;z-index:9;top:7px;right:7px;width:38px;height:34px;padding:0;border:0;border-radius:17px;background:rgba(0,0,0,.38);color:inherit;opacity:.85;cursor:pointer}
 .drv.nl .dv-t1>.u-size:focus-visible{opacity:1;outline:2px solid currentColor}
 .drv.nl[data-csz="s"]:not(.t2on) .dv-dock, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock{justify-content:flex-start}
-.drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl){flex:0 0 clamp(182px,50%,232px)!important;height:clamp(182px,50%,232px)!important}
+.drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl){flex:0 0 clamp(168px,44%,206px)!important;height:clamp(168px,44%,206px)!important}
 .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl), body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock>.dv-tile.dv-t1[data-on="np"]:has(.dv-np.pl){flex:0 0 clamp(262px,76%,336px)!important;height:clamp(262px,76%,336px)!important}
 .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="m"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="l"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{gap:8px!important;padding:12px!important}
 .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl, body.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra.t-umbra .drv.nl[data-csz="s"]:not(.t2on) .dv-dock .dv-t1 .dv-np.pl{justify-content:center!important;gap:10px!important}
@@ -7186,7 +7187,11 @@ const heroStep=(d,auto,from)=>heroTo(heroIdx%Math.max(1,heroPicks.length)+d,d,au
 setInterval(()=>{const hero=$('hero');if((A.active&&A.active!=='home')||!scrim.hidden||hero.hidden||document.body.classList.contains('reduce-motion')||document.hidden||heroPicks.length<2||A.prism.ang(hero)||heroHover||Date.now()<heroHold)return;heroStep(1,true)},6500);
 /* switch tabs: one place, so the banner, search, filters and the little entrance animation all agree */
 function goTab(c){if(c==='news'&&A.hd&&A.hd.on()&&A.hd.has('news')){c='all';A.hd.open('news',true)}store.set('pa-homecat',c);homeQ='';homeFind=false;homeSub='all';const hs=$('homesearch');if(hs)hs.value='';renderHome();
-  const b=document.body;b.classList.remove('tabin');void b.offsetWidth;b.classList.add('tabin');if(THEMES[prefs.look].tv||window.scrollY>260)window.scrollTo({top:0,behavior:'smooth'})}
+  const b=document.body;b.classList.remove('tabin');void b.offsetWidth;b.classList.add('tabin');if(THEMES[prefs.look].tv||window.scrollY>260)window.scrollTo({top:0,behavior:'smooth'});
+  if(!THEMES[prefs.look].tv){setTimeout(seatBar,90);setTimeout(seatBar,750)}}
+/* Android's web view can leave the bottom bar drawn a little off after a tab changes the page's height, until you
+   scroll. So give it that scroll (a pixel and back) and lay the bar out again. */
+function seatBar(){const f=$('homefilter');if(!f||document.body.classList.contains('drv-full'))return;const y=window.scrollY;if(y>260)return;document.body.classList.remove('u-tuck');window.scrollTo(0,y+1);window.scrollTo(0,y);const d=f.style.display;f.style.display='none';void f.offsetHeight;f.style.display=d}
 A.goTab=goTab;A.homeSearching=()=>!!String(homeQ||'').trim();
 function renderHome(){setTimeout(()=>A.railSync&&A.railSync(),0);A.renderApps&&A.renderApps();if(A.newsDash)A.newsDash.paint();
   const tv=!!THEMES[prefs.look].tv,last=store.get('pa-last',null),lg=last&&A.games[last];
@@ -12318,7 +12323,7 @@ function choose(i){if(!S.routes[i])return;S.ri=i;MV.route=S.routes[i];paintAll()
 function begin(sim){const R=S.routes[S.ri];if(!R||!S.dest)return;try{ttReset()}catch(_){}if(!sim&&!TSY.display)setTimeout(()=>{try{fuelAsk()}catch(_){}},3500);S.drop=null;S.logged=false;tsReset();S.R=R;R.k=0;R.kd=0;R.idx=0;R.from=0;R.prog=0;R.rem=R.dist;R.remT=R.dur;S.mode='nav';MV.ub=0;S.arr=false;S.said={};S.off=0;MV.route=R;if(!sim){try{tripSave(true)}catch(_){}}try{chipsSync()}catch(_){}MV.alts=[];MV.follow=true;MV.idle=0;MV.userMoved=true;MV.go=Date.now();JK.h=JK.b=JK.w=JK.wa=JK.fr=0;JK.n=JK.t=JK.s=JK.hf=JK.lf=JK.dcs=0;JK.sv=0;JK.at=Date.now();MV.pm=false;try{preWarm()}catch(_){}MV.rs=null;MV.fo=null;MV.hv=null;MV.zi=null;G.sps=null;try{const b0=routeHdAt(R,0,0);if(b0!=null){G.hs=b0;MV.th=b0*Math.PI/180}}catch(_){}
   addRecent(S.dest);lock();turn(T2,nlOn()?4:1);paintAll();try{const m=Q('.dv-map'),t2=Q('.dv-t2');if(m&&!S.full){const r=m.getBoundingClientRect(),r2=t2?t2.getBoundingClientRect():r;if(r.top<0||r.bottom>innerHeight||r2.bottom>innerHeight-84)m.scrollIntoView({block:'start',behavior:'smooth'})}}catch(_){}if(sim)simDrive(R);else{startGps(true);if(G.lat!=null){track();follow()}else{const q=proj(R.ll[0][0],R.ll[0][1]);MV.tcx=q.x;MV.tcy=q.y;MV.tz=16}}
   if(!sim)speak('Starting directions to '+S.dest.n);kick()}
-function endTrip(){try{visTick();visEnd();VIS=null}catch(_){}try{TSY.end()}catch(_){}try{ttReset()}catch(_){}try{ahReset()}catch(_){}try{if(S.mode==='nav')logTrip()}catch(_){}try{store.set(TRK,null);chipsSync()}catch(_){}reqS++;S.mode='idle';S.R=null;S.routes=[];S.dest=null;S.stops=[];S.drop=null;banOpen(false,true);S.arr=false;try{svChip()}catch(_){}S.said={};S.note='';S.q='';MV.route=null;MV.alts=[];MV.th=0;MV.tay=.5;MV.follow=true;if(G.sim){clearInterval(G.sim.t);G.sim=null;G.lat=null;G.sp=null;G.hd=null;if(!watch&&G.want)startGps(true)}
+function endTrip(){try{visTick();visEnd();VIS=null}catch(_){}try{TSY.end()}catch(_){}try{ttReset()}catch(_){}try{ahReset()}catch(_){}try{if(S.mode==='nav')logTrip()}catch(_){}try{store.set(TRK,null);chipsSync()}catch(_){}reqS++;S.mode='idle';S.R=null;S.routes=[];S.dest=null;S.stops=[];S.drop=null;S.wdis=null;banOpen(false,true);S.arr=false;try{svChip()}catch(_){}S.said={};S.note='';S.q='';MV.route=null;MV.alts=[];MV.th=0;MV.tay=.5;MV.follow=true;if(G.sim){clearInterval(G.sim.t);G.sim=null;G.lat=null;G.sp=null;G.hd=null;if(!watch&&G.want)startGps(true)}
   try{if(A.voice)A.voice.stop();else if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}if(!S.full&&!modeOn())unlock();if(!T2.user)turn(T2,T2.def());paintAll();if(G.lat!=null){const q=proj(G.lat,G.lon);MV.tcx=q.x;MV.tcy=q.y;MV.tz=15.5}kick()}
 /* a demo drive along the chosen route, so you can see the screen work without leaving the couch */
 function simDrive(R){stopGps();const v=15.5,pts=R.ll,cum=R.cum;let dist=0;G.sim={t:0};G.st='on';G.trip=0;TS.d0=0;G.last=null;
@@ -12346,7 +12351,7 @@ function skeleton(){S.mfs=false;XP.on=null;clearTimeout(XP.tm);const P=places(),
     <button type="button" class="dv-ts" data-dv="ts" aria-live="polite" aria-label="d/TS link status" hidden></button>
     <div class="dv-bot"><div class="dv-road" hidden></div><div class="dv-sp dv-mspd" hidden role="img"></div><div class="dv-lim dv-mlim us" hidden role="img"></div><div class="dv-nbar" hidden></div><button class="dv-svb" data-dv="sv" hidden>${A.icon('streetview')}<span>Look around</span></button><div class="dv-eta" hidden></div><div class="dv-clk" role="timer" aria-label="Time and battery"></div></div>
     <div class="dv-mp" role="group" aria-label="Music" hidden></div>
-    <div class="dv-ps" hidden></div><div class="dv-msg" hidden></div><div class="dv-glance"><button type="button" class="dv-gbt dv-gbt-ah" data-dv="peek" data-f="ahd" hidden></button><button type="button" class="dv-gbt dv-gbt-wx" data-dv="peek" data-f="wx" aria-label="Weather" hidden></button></div><span class="dv-att"></span></section>
+    <div class="dv-ps" hidden></div><div class="dv-msg" hidden></div><div class="dv-warnbox" hidden><button type="button" class="dv-gbt dv-gbt-ah" data-dv="peek" data-f="ahd"></button><button type="button" class="dv-warnx" data-dv="wdis" aria-label="Dismiss this warning">&times;</button></div><div class="dv-glance"><button type="button" class="dv-gbt dv-gbt-wx" data-dv="peek" data-f="wx" aria-label="Weather" hidden></button></div><span class="dv-att"></span></section>
   <aside class="dv-dock">${tileHtml(T1)}${tileHtml(T2)}<button type="button" class="dv-peekx" data-dv="peek" data-f="">${A.icon('close')}<span>Back</span></button></aside></div></div>`}
 /* the second card (trip, speed, weather, nearby, ahead) only shows when you ask: tap the arrival time, the weather or a warning on the map. It goes back by itself */
 function peek(f){const d=Q('.drv'),t=tl(T2);if(!d||!t||!d.classList.contains('nl'))return;clearTimeout(S.pkT);const on=!!f;if(on&&S.mfs){const m=Q('[data-dv="mfs"]');if(m)m.click()}
@@ -12396,7 +12401,7 @@ function fuelShow(L,pk){if(FU.box||!FU.d)return;const x=pk&&pk.x,u=mi(),n=Math.r
   const near=x?(pk.priced?'Cheapest nearby: ':'Nearest gas: ')+x.n+(fuelPr(x)!=null?' · '+x.fp:'')+(x.d!=null?' · '+fdist(x.d):''):'I couldn’t find a station nearby right now.';
   b.innerHTML=`${A.icon('local_gas_station')}<b>About ${n} ${fuU()} of fuel left<small>${esc(near)}</small></b>${x?`<button class="btn filled" data-fu="go">${S.mode==='nav'&&S.R?'Add as a stop':'Navigate'}</button>`:''}<button class="btn text" data-fu="no">Not now</button><button class="btn text" data-fu="set">Update range</button><i class="mv-bar" style="animation-duration:30s;background:#ffb347"></i>`;
   b.addEventListener('click',e=>{const q=e.target.closest('[data-fu]');if(!q)return;const k=q.dataset.fu;if(k==='go')fuelGo(x);else if(k==='set'){fuelHide(10*60000);fuelDlg()}else fuelHide(12*60000)});
-  document.body.appendChild(b);FU.box=b;FU.tm=setTimeout(()=>fuelHide(12*60000),30000);FU.d.al=1;fuelSave();
+  document.body.appendChild(b);offerPlace(b);FU.box=b;FU.tm=setTimeout(()=>fuelHide(12*60000),30000);FU.d.al=1;fuelSave();
   speak('About '+n+' '+(u?'miles':'kilometers')+' of fuel left.'+(x?' '+(pk.priced?'The cheapest nearby is ':'The nearest gas is ')+x.n+', '+fdist(x.d||0)+' away.':''))}
 function fuelCheck(now){const d=FU.d,L=fuelLeftM();if(!d||L==null||G.sim||FU.busy)return;
   if(L>(d.w||80467)){if(d.al){d.al=0;fuelSave()}return}
@@ -12417,7 +12422,7 @@ function fuelAsk(){if(FU.box||document.hidden||G.sim)return;const d=FU.d,now=Dat
   const b=document.createElement('div');b.className='mv-offer fu-offer';b.setAttribute('role','group');b.setAttribute('aria-label','Miles to empty');
   b.innerHTML=`${A.icon('local_gas_station')}<b>${mi()?'Miles':'Kilometers'} to empty?<small>Tell me once and I’ll warn you before you run low.</small></b><button class="btn filled" data-fu="set">Set</button><button class="btn text" data-fu="no">Not now</button><i class="mv-bar" style="animation-duration:14s"></i>`;
   b.addEventListener('click',e=>{const q=e.target.closest('[data-fu]');if(!q)return;fuelHide(0);if(q.dataset.fu==='set')fuelDlg()});
-  document.body.appendChild(b);FU.box=b;FU.tm=setTimeout(()=>fuelHide(0),14000)}
+  document.body.appendChild(b);offerPlace(b);FU.box=b;FU.tm=setTimeout(()=>fuelHide(0),14000)}
 /* ---------- traffic ahead: TomTom Traffic Incidents, with your own free key ----------
    While you navigate it asks TomTom every couple of minutes about crashes, closed roads, lane closures, construction and slowdowns around the road ahead, keeps the ones that sit on your route, and speaks up for a serious one. If a different road avoids it and costs less than the delay, it offers that road. The key stays on this device. TomTom shares no police or speed-trap reports. */
 const TTK='pa-dev-ttkey',ttKey=()=>{const v=store.get(TTK,'');return typeof v==='string'&&/^[\w-]{20,80}$/.test(v)?v:''};
@@ -12479,7 +12484,7 @@ function ttShow(h,alt){if(TT.box||FU.box)return;const x=h.x,m=Math.round(x.dl/60
   const sub=(m>=1?'About '+m+' min of delay. ':'')+(alt?(alt.save>=60?'A different road saves about '+Math.round(alt.save/60)+' min overall'+(alt.extra>=60?' (it is '+Math.round(alt.extra/60)+' min longer on its own).':'.'):alt.extra>=60?'A way around adds '+Math.round(alt.extra/60)+' min.':'A way around costs almost no time.'):x.ev?x.ev.slice(0,70):'');
   b.innerHTML=`${A.icon((TTC[x.ic]||[])[1]||'warning')}<b>${esc(ttName(x))} · ${esc(fdist(h.d))} ahead<small>${esc(sub)}</small></b>${alt?'<button class="btn filled" data-tt="go">'+(alt.save>=60?'Detour · saves '+Math.round(alt.save/60)+' min':'Take the detour')+'</button>':''}<button class="btn text" data-tt="no">${alt?'Stay on route':'OK'}</button><i class="mv-bar" style="animation-duration:22s;background:#ff7a59"></i>`;
   b.addEventListener('click',e=>{const q=e.target.closest('[data-tt]');if(!q)return;const R=alt&&alt.r;ttHide();if(q.dataset.tt==='go')ttUse(R)});
-  document.body.appendChild(b);TT.box=b;TT.tm=setTimeout(ttHide,22000);
+  document.body.appendChild(b);offerPlace(b);TT.box=b;TT.tm=setTimeout(ttHide,22000);
   speak((TTC[x.ic]?TTC[x.ic][0]:'Traffic problem')+' ahead in '+spoken(fdist(h.d))+'.'+(m>=1?' About '+m+' minutes of delay.':'')+(alt?' There is a way around.':''))}
 function ttUse(R){if(!R||S.mode!=='nav')return;R.k=0;R.kd=0;R.idx=0;R.from=0;R.prog=0;R.rem=R.dist;R.remT=R.dur;S.R=R;S.routes=[R];S.ri=0;S.said={};S.off=0;S.rr=Date.now();MV.route=R;
   try{tripSave(true)}catch(_){}S.note='';msg();track();syncPins();paintAll();kick();TT.ahead=[];TT.t=0;speak('Taking the detour')}
@@ -12551,12 +12556,19 @@ function ahWx(){const out=[],imp=mi();RW.items.forEach(m=>{const w=m.w;if(!w)ret
     if(!t)return;const ic=A.wxIcon(cd,w.day);out.push({k:'wx',lv:lv,pic:ic.pic,t:t+' '+at,s:'Around '+fclock(m.eta)+(w.p>=10?' · '+w.p+'% chance':''),m:(m.fr||0)*ahLeft(S.R||{dist:0})})});return out}
 function ahList(){const R=S.mode==='nav'&&!S.arr?S.R:null;if(!R)return[];const prog=R.prog||0,L=ahWx();
   AH.nws.forEach(a=>{const d=a.m-prog;L.push({k:'nws',lv:a.sv>=3?3:2,ic:'warning',t:a.ev,s:(a.ex?untilW(a.ex):'Weather service alert')+(d>3000?' · reaches '+fdist(d)+' ahead':' · where you are'),m:Math.max(0,d)})});
-  TT.ahead.filter(h=>h.d<=60000).slice(0,4).forEach(h=>L.push({k:'inc',lv:h.s>=70?3:h.s>=40?2:1,ic:(TTC[h.x.ic]||[])[1]||'warning',t:ttName(h.x),s:fdist(h.d)+' ahead'+(h.x.dl>=60?' · +'+Math.round(h.x.dl/60)+' min':''),m:h.d}));
+  TT.ahead.filter(h=>h.d<=60000).slice(0,4).forEach(h=>L.push({k:'inc',id:h.x.id,lv:h.s>=70?3:h.s>=40?2:1,ic:(TTC[h.x.ic]||[])[1]||'warning',t:ttName(h.x),s:fdist(h.d)+' ahead'+(h.x.dl>=60?' · +'+Math.round(h.x.dl/60)+' min':''),m:h.d}));
   AH.poi.forEach(p=>{const d=p.m-prog;if(d>300)L.push({k:'poi',lv:1,ic:p.ic,t:p.n,s:p.ty+' · '+fdist(d)+' ahead'+(p.off>250?', '+fdist(p.off)+' off the road':''),m:d})});
   const dm=RW.items.filter(m=>m.kind==='dest'&&m.w)[0];if(dm&&dm.w.day===false&&!isNight())L.push({k:'info',lv:1,ic:'dark_mode',t:'You’ll arrive after dark',s:'Around '+fclock(dm.eta)+' at '+(S.dest?S.dest.n:'your destination'),m:1e9});
   const el=(Date.now()-TS.t0)/1000;if(!G.sim&&el>=7200)L.push({k:'info',lv:1,ic:'timer',t:'Driving for '+fdur(el),s:'A break at the next safe stop can help',m:1e9+1});
   return L.sort((a,b)=>b.lv-a.lv||a.m-b.m)}
 /* the single most important thing, shown on the Trip tile itself; the whole list opens with the tile */
+/* which warning this is, so closing one doesn't close the next of its kind */
+const warnKey=i=>i.k+'|'+i.t+(i.id!=null?'|'+i.id:'');
+let warnRO=null,warnBan=null;
+function warnPlace(){const b=Q('.dv-ban'),d=Q('.drv');if(!b||!d)return;d.style.setProperty('--banh',(b.hidden?0:b.offsetHeight+8)+'px');
+  if(warnBan!==b&&window.ResizeObserver){warnBan=b;if(warnRO)warnRO.disconnect();warnRO=new ResizeObserver(()=>warnPlace());warnRO.observe(b)}}
+/* offers that pop up on a drive (traffic, fuel) sit under the turn banner too, never over the truck */
+function offerPlace(o){const b=Q('.dv-ban');if(!b||b.hidden||S.mode!=='nav'||innerWidth<=innerHeight)return;const r=b.getBoundingClientRect();o.classList.add('u-side');o.style.setProperty('--ox',Math.round(r.left)+'px');o.style.setProperty('--oy',Math.round(r.bottom+8)+'px');o.style.setProperty('--ow',Math.round(Math.max(300,r.width))+'px')}
 function ahStrip(){const L=ahList();if(!L.length)return'';const x=L[0],more=L.length-1;
   return`<div class="dv-ah lv-${x.lv}" role="status" aria-label="Ahead on your route"><span class="dv-ai">${x.pic||A.icon(x.ic)}</span><span class="dv-at"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>${more>0?`<i>+${more}</i>`:''}</div>`}
 function ahRows(){const L=ahList(),ok=[];if(RW.st==='ok')ok.push('weather');if(AH.nOk)ok.push('weather alerts');if(AH.pOk)ok.push('places');if(ttOn()&&TT.ok&&!TT.err)ok.push('traffic');
@@ -12564,7 +12576,7 @@ function ahRows(){const L=ahList(),ok=[];if(RW.st==='ok')ok.push('weather');if(A
   const body=L.length?`<div class="dv-xrs">${L.slice(0,8).map(row).join('')}</div>`:ok.length?`<div class="dv-rwn tt-ok">Nothing to watch for ahead.</div>`:`<small class="dv-xe">${AH.nBusy||AH.pBusy||RW.st==='load'?'Checking the road ahead…':'Couldn’t check the road ahead right now.'}</small>`;
   return`<div class="dv-rwh">Ahead on your route</div>`+body+(ok.length?`<small class="dv-xe">Checked: ${ok.join(', ')}${ttOn()?'':'. Add a TomTom key in Drive settings to include crashes and road closures'}.</small>`:'')}
 function ahdFill(){const f=Q('.dv-ahd');if(!f)return;const R=S.mode==='nav'&&!S.arr?S.R:null,L=R?ahList():[];let h;
-  {const g=Q('.dv-gbt-ah');if(g){const x=L[0];g.hidden=!x;if(x)put(g,(x.pic||A.icon(x.ic))+'<span><b>'+esc(x.t)+'</b><small>'+esc(x.s)+'</small></span>'+(L.length>1?'<em>+'+(L.length-1)+'</em>':''))}}
+  {const g=Q('.dv-gbt-ah');if(g){const M=L.filter(i=>!(S.wdis&&S.wdis[warnKey(i)])),x=M[0],w=g.parentNode;w.hidden=!x;w._x=x?warnKey(x):'';if(x){put(g,(x.pic||A.icon(x.ic))+'<span><b>'+esc(x.t)+'</b><small>'+esc(x.s)+'</small></span>'+(M.length>1?'<em>+'+(M.length-1)+'</em>':''));warnPlace()}}}
   if(!R)h=`<div class="dv-h">Ahead</div><div class="dv-ahe"><b>${S.arr?'You’ve arrived':'Nothing ahead yet'}</b><small>${S.arr?esc(S.dest?S.dest.n:''):'Start directions and weather, crashes and places along the road show here.'}</small></div>`;
   else if(!L.length){const chk=AH.nBusy||AH.pBusy||RW.st==='load';h=`<div class="dv-h">Ahead</div><div class="dv-ahe ok"><b>${chk?'Checking the road…':'Clear road ahead'}</b><small>${chk?'Looking at weather and traffic on your route.':'Nothing to watch for on your route.'}</small></div>`}
   else{const row=x=>`<div class="dv-ahr lv-${x.lv}"><span class="dv-ai">${x.pic||A.icon(x.ic)}</span><span class="dv-at"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span></div>`;
@@ -13648,7 +13660,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   else if(k==='mfs')mapFs(!S.mfs);else if(k==='more')railMore();else if(k==='apps'){railMore(false);if(S.mfs)mapFs(false);const t1=T1;t1.user=true;turn(t1,1);if(tl(t1)&&xpLv(tl(t1))===0)setTimeout(()=>{try{tileXp(t1,true)}catch(_){}},S.mfs?420:60)}else if(k==='menu'){if(A.railOpen)A.railOpen()}else if(k==='ts'){if(A.openSettings)A.openSettings('theme')}
   else if(k==='ban'){const bn=Q('.dv-ban');if(bn)banOpen(!bn.classList.contains('open'))}
   else if(k==='stopx'){const v=S.R&&S.R.vias&&S.R.vias[+b.dataset.i];if(v){S.stops=S.stops.filter(x=>x!==v);S.lastStop=null;reroute('stop')}}
-  else if(k==='pnear')nearHere(b.dataset.k);else if(k==='pnp')nearPick(+b.dataset.i);else if(k==='dropx')dropClear();else if(k==='droppark'){const d=S.drop;if(d){const o=parkSave(d.lat,d.lon,'pin',0);dropClear();parkFlash(o)}}else if(k==='dropgo'){const d=S.drop;if(d)pickPlace({n:d.n,s:d.s,lat:d.lat,lon:d.lon})}else if(k==='dropstop'){if(S.drop)addStop(S.drop)}
+  else if(k==='pnear')nearHere(b.dataset.k);else if(k==='pnp')nearPick(+b.dataset.i);else if(k==='dropx')dropClear();else if(k==='wdis'){const w=Q('.dv-warnbox');if(w&&w._x){(S.wdis=S.wdis||{})[w._x]=1;paintAll()}}else if(k==='droppark'){const d=S.drop;if(d){const o=parkSave(d.lat,d.lon,'pin',0);dropClear();parkFlash(o)}}else if(k==='dropgo'){const d=S.drop;if(d)pickPlace({n:d.n,s:d.s,lat:d.lat,lon:d.lon})}else if(k==='dropstop'){if(S.drop)addStop(S.drop)}
   else if(k==='aulib'){if(A.audOpen)A.audOpen.au('https://www.audible.com/library','Audible')}else if(k==='auweb')A.go('https://www.audible.com/library/titles','Audible')
   else if(k==='almore'){AP.al=(AP.al||60)+60;appsFill()}
   else if(k==='gogo')goPlace(b.dataset.k);else if(k==='grec'){const x=recents()[+b.dataset.i];if(x)pickPlace(Object.assign({},x))}else if(k==='ppl')pplDlg();else if(k==='pcall'){const x=PPL()[+b.dataset.i];if(x&&A.bridge)A.bridge.call(x.t,x.n)}else if(k==='ptext'){const x=PPL()[+b.dataset.i];if(x)pplText(x)}
@@ -23409,7 +23421,7 @@ document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#ux
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(PAN||isOpen())){e.stopPropagation();PAN?closePanel():shut()}},true);
 document.addEventListener('click',e=>{const t=e.target&&e.target.closest?e.target:null,x=t&&t.closest('[data-ux]');if(PAN&&t&&!t.closest('#ux-ch')&&!x){closePanel();return}
   if(t&&t.closest('#ux-ch [data-ucd]'))return;
-  if(!x)return;const k=x.dataset.ux;if(k==='chaps')openPanel();else if(k==='close')closePanel();
+  if(!x)return;const k=x.dataset.ux;if(k==='dockx'){const m=song();dkOff={paused:!dkPlaying(m,m?null:now())};dock()}else if(k==='chaps')openPanel();else if(k==='close')closePanel();
   else if(k==='go')A.drvGo(x.dataset.k)
   else if(k==='mic'){const v=$('searchBtn');if(A.jump&&A.jump.mic)A.jump.mic();else if(v)v.click()}
   else if(k==='find'){if(A.jump&&A.jump.open)A.jump.open(false);else{const v=$('searchBtn');if(v)v.click()}}
@@ -23430,12 +23442,19 @@ const song=()=>{try{const n=A.aud&&A.aud.now&&A.aud.now();return n&&n.title?n:nu
 const pic=(c,i)=>c?`<img src="${esc(c)}" alt="" referrerpolicy="no-referrer">`:ic(i);
 const BAR=w=>`<span class="au-bar"><b style="width:${w||0}%"></b></span>`;
 let SH=null,dk=null;
-function dock(){const m=song(),n=m?null:now(),cat=document.body.dataset.homecat,here=on()&&A.active==='home'&&(m||n)&&cat!=='drive'&&!A.homeSearching();
+/* The bar only turns up for something that has played since d/OS opened, so a book or song left paused doesn't bring
+   it back by itself. Closed with its x, it stays away until you pause and play again. */
+let dkKey='',dkOff=null;
+const dkPlaying=(m,n)=>!!(m?m.playing:n&&going(n));
+function dkWanted(m,n){if(!m&&!n)return false;const k=m?'m|'+m.title+'|'+(m.by||''):'b|'+n.t,p=dkPlaying(m,n);
+  if(p){dkKey=k;if(dkOff&&dkOff.paused)dkOff=null}else if(dkOff)dkOff.paused=true;return !dkOff&&dkKey===k}
+function dock(){const m=song(),n=m?null:now(),cat=document.body.dataset.homecat,want=dkWanted(m,n),here=on()&&A.active==='home'&&want&&cat!=='drive'&&!A.homeSearching();
   document.body.classList.toggle('u-dock',!!here);document.body.classList.toggle('u-play',!!(m?m.playing:n&&going(n)));
   if(!here){return}
   if(!dk){dk=document.createElement('div');dk.id='u-dock';dk.className='au-fp-none u-np';dk.setAttribute('role','region');dk.setAttribute('aria-label','Now playing');document.body.appendChild(dk)}
   if(m)put(dk,`<span class="ud-c">${pic(m.img,'music_note')}</span><span class="ud-m" data-ux="sheet"><b>${esc(m.title)}</b><small>${esc(m.by||'')}</small>${m.ext?'':BAR(0)}</span>`+(m.ext?`<button type="button" class="ud-b" data-aud="xopen" aria-label="Open YouTube Music">${ic('open_in_new')}</button>`:`<button type="button" class="ud-b big" data-aud="pp" aria-label="${m.playing?'Pause':'Play'}">${ic(m.playing?'pause':'play_arrow')}</button><button type="button" class="ud-b" data-aud="next" aria-label="Next">${ic('skip_next')}</button>`));
   else{const h=chapAt(n),f=far(n),b=book(n);put(dk,`<span class="ud-c">${pic(n.c||b.img,'menu_book')}</span><span class="ud-m" data-ux="sheet"><b>${esc(h?h[0]:n.t)}</b><small>${esc(h?n.t:n.a||'Audiobook')}</small>${h?`<span class="ux-sq">${BAR(0)}</span>`:''}</span><button type="button" class="ud-b big" data-ux="play" aria-label="${going(n)?'Pause':'Play'}">${ic(going(n)?'pause':'play_arrow')}</button>${H().audChap?`<button type="button" class="ud-b" data-ual="fwd" aria-label="Ahead 30 seconds">+30</button>`:''}`)}
+  if(!dk.querySelector('.ud-x'))dk.insertAdjacentHTML('beforeend',`<button type="button" class="ud-b ud-x" data-ux="dockx" aria-label="Hide this bar">${ic('close')}</button>`);
   tick()}
 function sheet(){const m=song(),n=m?null:now();if(!SH||SH.hidden)return;if(!m&&!n){shut();return}
   let art,tx,mid,act;
@@ -23538,13 +23557,13 @@ setInterval(()=>{if(!document.hidden&&on())home()},2000);home();
 })();
 }catch(__e){window.__pmErr&&window.__pmErr(1,__e)}
 </script><style id="u-glass">/* The Drive card as glass: the map shows through, frosted. */
-body.t-umbra .drv.drv.nl .dv-dock .dv-tile.dv-t1.dv-t1.dv-t1{-webkit-backdrop-filter:blur(13px) saturate(1.7)!important;backdrop-filter:blur(13px) saturate(1.7)!important;border-radius:26px!important;box-shadow:0 18px 36px -16px rgba(0,0,0,.8)!important;perspective:none!important}
+body.t-umbra .drv.drv.nl .dv-dock .dv-tile.dv-t1.dv-t1.dv-t1{-webkit-backdrop-filter:blur(11px) saturate(1.7)!important;backdrop-filter:blur(11px) saturate(1.7)!important;border-radius:26px!important;box-shadow:0 18px 36px -16px rgba(0,0,0,.8)!important;perspective:none!important}
 body.t-umbra .drv.drv.nl .dv-t1 .dv-3d{transform:none!important;transform-style:flat!important}
 body.t-umbra .drv.drv.nl .dv-t1.dv-t1 .dv-face{transform:none!important}
 body.t-umbra .drv.drv.nl .dv-t1.dv-t1 .dv-face:not(.on){opacity:0;visibility:hidden;transition:opacity .22s ease,visibility 0s .22s}
 body.t-umbra .drv.drv.nl .dv-t1.dv-t1 .dv-face.on{opacity:1;visibility:visible;transition:opacity .22s ease}
 body.t-umbra .drv.drv.nl .dv-dock .dv-t1.dv-t1 .dv-face.dv-face.dv-face{
-  background:linear-gradient(158deg,rgba(255,255,255,.17) 0,rgba(255,255,255,.05) 30%,rgba(255,255,255,0) 30.3%),linear-gradient(165deg,rgba(72,76,88,.56),rgba(22,24,30,.52) 55%,rgba(30,22,12,.62))!important;
+  background:linear-gradient(158deg,rgba(255,255,255,.17) 0,rgba(255,255,255,.05) 30%,rgba(255,255,255,0) 30.3%),linear-gradient(165deg,rgba(72,76,88,.42),rgba(22,24,30,.37) 55%,rgba(30,22,12,.48))!important;
   -webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;border:0!important;border-radius:26px!important}
 body.t-umbra .drv.drv.nl .dv-t1 .dv-face::after{content:'';position:absolute;inset:0;border-radius:26px;padding:1.3px;pointer-events:none;z-index:6;
   background:linear-gradient(160deg,rgba(255,255,255,.8),rgba(255,255,255,.2) 28%,rgba(255,255,255,.13) 70%,rgba(245,165,36,.75));
@@ -23559,4 +23578,16 @@ body.t-umbra .drv.drv.nl .dv-t1 .dv-np :is(.dv-npbg,.dv-swl){opacity:.25}
 body.t-umbra .drv.drv.lite.nl .dv-dock .dv-tile.dv-t1.dv-t1.dv-t1{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 body.t-umbra .drv.drv.lite.nl .dv-dock .dv-t1.dv-t1 .dv-face.dv-face.dv-face{background:linear-gradient(165deg,#2a2d35,#16181e 55%,#1e170d)!important}
 body.t-umbra .drv.drv.lite.nl .dv-t1 .dv-face{transition:none!important}
+/* Warnings on a drive: under the turn banner, with a way to close them. */
+.dv-warnbox{display:none}
+.drv.nl .dv-warnbox:not([hidden]){display:flex;position:absolute;z-index:6;align-items:center;gap:8px;left:calc(var(--m) + var(--sol) + var(--rw) + calc(18px*var(--k,1)));top:calc(var(--m) + var(--banh,0px));max-width:min(calc(374px*var(--k,1)),calc(100% - var(--m)*3 - var(--rw) - var(--nlw)))}
+.drv.nl .dv-map.quiet .dv-warnbox{left:calc(var(--m) + var(--sol))}
+.drv.nl[data-cs="left"] .dv-warnbox{left:auto;right:calc(var(--m) + var(--sar) + var(--rw) + calc(18px*var(--k,1)))}
+.drv.nl[data-cs="left"] .dv-map.quiet .dv-warnbox{left:auto;right:calc(var(--m) + var(--sar))}
+.drv.nl[data-m="preview"] .dv-warnbox,.drv.nl .dv-ban.open~.dv-warnbox{display:none}
+.drv.nl .dv-warnbox .dv-gbt{min-width:0;flex:0 1 auto}
+.drv.nl .dv-warnbox .dv-warnx{flex:none;width:44px;height:44px;border:0;border-radius:22px;padding:0;font:400 24px/1 var(--font,system-ui);color:#f4f4f5;background:rgba(18,20,26,.86);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);cursor:pointer;pointer-events:auto}
+.mv-offer.mv-offer.fu-offer.u-side{left:var(--ox);top:var(--oy);bottom:auto;transform:none;width:var(--ow);max-width:var(--ow);-webkit-animation:none;animation:none}
+.drv.drv.drv.nl[data-csz="s"]:not(.t2on) .dv-dock.dv-dock .dv-t1.dv-t1 .dv-np.dv-np.pl{gap:7px!important;padding:10px!important}
+.drv.drv.drv.nl[data-csz="s"]:not(.t2on) .dv-dock.dv-dock .dv-t1.dv-t1 .dv-np.dv-np.pl .dv-art.dv-art.xl{width:50px!important;height:50px!important;max-height:50px!important}
 </style><script>if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script></body></html>
