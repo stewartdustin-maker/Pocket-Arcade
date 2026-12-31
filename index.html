@@ -7187,11 +7187,7 @@ const heroStep=(d,auto,from)=>heroTo(heroIdx%Math.max(1,heroPicks.length)+d,d,au
 setInterval(()=>{const hero=$('hero');if((A.active&&A.active!=='home')||!scrim.hidden||hero.hidden||document.body.classList.contains('reduce-motion')||document.hidden||heroPicks.length<2||A.prism.ang(hero)||heroHover||Date.now()<heroHold)return;heroStep(1,true)},6500);
 /* switch tabs: one place, so the banner, search, filters and the little entrance animation all agree */
 function goTab(c){if(c==='news'&&A.hd&&A.hd.on()&&A.hd.has('news')){c='all';A.hd.open('news',true)}store.set('pa-homecat',c);homeQ='';homeFind=false;homeSub='all';const hs=$('homesearch');if(hs)hs.value='';renderHome();
-  const b=document.body;b.classList.remove('tabin');void b.offsetWidth;b.classList.add('tabin');if(THEMES[prefs.look].tv||window.scrollY>260)window.scrollTo({top:0,behavior:'smooth'});
-  if(!THEMES[prefs.look].tv){setTimeout(seatBar,90);setTimeout(seatBar,750)}}
-/* Android's web view can leave the bottom bar drawn a little off after a tab changes the page's height, until you
-   scroll. So give it that scroll (a pixel and back) and lay the bar out again. */
-function seatBar(){const f=$('homefilter');if(!f||document.body.classList.contains('drv-full'))return;const y=window.scrollY;if(y>260)return;document.body.classList.remove('u-tuck');window.scrollTo(0,y+1);window.scrollTo(0,y);const d=f.style.display;f.style.display='none';void f.offsetHeight;f.style.display=d}
+  const b=document.body;b.classList.remove('tabin');void b.offsetWidth;b.classList.add('tabin');if(THEMES[prefs.look].tv||window.scrollY>260)window.scrollTo({top:0,behavior:'smooth'});}
 A.goTab=goTab;A.homeSearching=()=>!!String(homeQ||'').trim();
 function renderHome(){setTimeout(()=>A.railSync&&A.railSync(),0);A.renderApps&&A.renderApps();if(A.newsDash)A.newsDash.paint();
   const tv=!!THEMES[prefs.look].tv,last=store.get('pa-last',null),lg=last&&A.games[last];
@@ -23590,4 +23586,9 @@ body.t-umbra .drv.drv.lite.nl .dv-t1 .dv-face{transition:none!important}
 .mv-offer.mv-offer.fu-offer.u-side{left:var(--ox);top:var(--oy);bottom:auto;transform:none;width:var(--ow);max-width:var(--ow);-webkit-animation:none;animation:none}
 .drv.drv.drv.nl[data-csz="s"]:not(.t2on) .dv-dock.dv-dock .dv-t1.dv-t1 .dv-np.dv-np.pl{gap:7px!important;padding:10px!important}
 .drv.drv.drv.nl[data-csz="s"]:not(.t2on) .dv-dock.dv-dock .dv-t1.dv-t1 .dv-np.dv-np.pl .dv-art.dv-art.xl{width:50px!important;height:50px!important;max-height:50px!important}
+
+/* Trakt's header wraps instead of widening the page (a wide page drags the tab bar with it) */
+body:not(.tv) #trakt .ap-head{flex-wrap:wrap;gap:4px 8px}
+body:not(.tv) #trakt .ap-head .cathead{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+body:not(.tv) #trakt .tk-grid :is(.tk-nm,.tk-sb){white-space:normal;overflow-wrap:break-word}
 </style><script>if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script></body></html>
